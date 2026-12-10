@@ -70,3 +70,45 @@ jobs:
       with:
         name: ${{ matrix.version }}_report
         path: build/${{ matrix.version }}/report.json
+
+  progress:
+    # Publish progress badges to the `progress` branch.
+    # The README badges read from there.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: progress
+
+    steps:
+    # Checkout the repository
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    # Download the progress reports for all versions
+    - name: Download reports
+      uses: actions/download-artifact@v4
+      with:
+        pattern: '*_report'
+        path: reports
+
+    # Generate a badge for each version
+    - name: Generate badges
+      run: |
+        for report in reports/*_report/report.json; do
+          version=$(basename "$(dirname "$report")" _report)
+          python3 tools/progress_badges.py "$report" "$RUNNER_TEMP/progress/$version"
+        done
+
+    # Replace the `progress` branch with the new badges
+    - name: Publish badges
+      working-directory: ${{ runner.temp }}/progress
+      run: |
+        git init -q -b progress
+        git add .
+        git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update progress for ${{ github.sha }}"
+        git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" progress

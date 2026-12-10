@@ -4,9 +4,9 @@ Star Fox Assault
 
 [Build Status]: https://github.com/doldecomp/assault/actions/workflows/build.yml/badge.svg
 [actions]: https://github.com/doldecomp/assault/actions/workflows/build.yml
-[Code Progress]: https://decomp.dev/doldecomp/assault.svg?mode=shield&measure=code&label=Code
-[Data Progress]: https://decomp.dev/doldecomp/assault.svg?mode=shield&measure=data&label=Data
-[progress]: https://decomp.dev/doldecomp/assault
+[Code Progress]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/doldecomp/assault/progress/GF7E01/code.json
+[Data Progress]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/doldecomp/assault/progress/GF7E01/data.json
+[progress]: https://github.com/doldecomp/assault/tree/progress
 [Discord Badge]: https://img.shields.io/discord/727908905392275526?color=%237289DA&logo=discord&logoColor=%23FFFFFF
 [discord]: https://discord.gg/hKx3FJJgrV
 
