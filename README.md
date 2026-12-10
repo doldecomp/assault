@@ -1,4 +1,4 @@
-Star Fox Assault  
+Star Fox Assault
 [![Build Status]][actions] [![Code Progress]][progress] [![Data Progress]][progress] [![Discord Badge]][discord]
 =============
 
