@@ -4,7 +4,8 @@ object: sys/main.dol
 hash: ae7201e7acd5a29acc807d7668a856392fd37ff9
 symbols: config/GF7E01/symbols.txt
 splits: config/GF7E01/splits.txt
-# Links with the GC/2.6 linker; the DOL contains "MW2407 GC20Apr2004Patch1"
+# Links with the GC/2.6 linker (2.4.7 build 107); the GC/2.7 linker (3.0.4) puts .dtors
+# 8 bytes too early. The DOL contains "MetroTRK for GAMECUBE v2.6".
 mw_comment_version: 10
 
 # m7.rel and m009.rel are also on the disc, but they share module ID 11
