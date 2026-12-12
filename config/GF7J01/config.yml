@@ -1,0 +1,128 @@
+# See https://github.com/encounter/dtk-template/blob/main/config/GAMEID/config.example.yml for documentation.
+object_base: orig/GF7J01
+
+object: sys/main.dol
+hash: defaf4b967dfc46f8c9da6c0d84af01f53c9d92a
+symbols: config/GF7J01/symbols.txt
+splits: config/GF7J01/splits.txt
+# The DOL contains "MetroTRK for GAMECUBE v2.6".
+mw_comment_version: 10
+
+# m009.rel is excluded
+# - it seems to expect an older version of the game (where the main.dol file is larger)
+modules:
+- object: files/m0.rel
+  hash: 8274f49cfea29b0ea0953c5789d9c5c46b80ab3c
+  links: [m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m0/symbols.txt
+  splits: config/GF7J01/m0/splits.txt
+# - object: files/m009.rel
+#   hash: 6b944676f44a0ac03421046656f8e2932f242624
+#   symbols: config/GF7J01/m009/symbols.txt
+#   splits: config/GF7J01/m009/splits.txt
+#   links: []
+- object: files/m1.rel
+  hash: 873c900757afa870d99ad31c4af10eb91f959d8c
+  links: [m0, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m1/symbols.txt
+  splits: config/GF7J01/m1/splits.txt
+- object: files/m10.rel
+  hash: 9f06b5fd8b710b0201e68a70a4a69b800b8de664
+  links: [m0, m1, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m10/symbols.txt
+  splits: config/GF7J01/m10/splits.txt
+- object: files/m2.rel
+  hash: 27e5a024405215a4748da506be2bdd5c5de97bab
+  links: [m0, m1, m10, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m2/symbols.txt
+  splits: config/GF7J01/m2/splits.txt
+- object: files/m3.rel
+  hash: db98a1286a723d2f23259dd8a4786547cdba6665
+  links: [m0, m1, m10, m2, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m3/symbols.txt
+  splits: config/GF7J01/m3/splits.txt
+- object: files/m4.rel
+  hash: f60ebd6802a50f14ee3d60b5c968aefc4073e1a4
+  links: [m0, m1, m10, m2, m3, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m4/symbols.txt
+  splits: config/GF7J01/m4/splits.txt
+- object: files/m5.rel
+  hash: 30d9b5e25a2f83c532628bdba71beffcd2dbc791
+  links: [m0, m1, m10, m2, m3, m4, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m5/symbols.txt
+  splits: config/GF7J01/m5/splits.txt
+- object: files/m6.rel
+  hash: 12a12abf61b1ad15cf113317d6f6dd7bba6e81a5
+  links: [m0, m1, m10, m2, m3, m4, m5, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m6/symbols.txt
+  splits: config/GF7J01/m6/splits.txt
+- object: files/m7.rel
+  hash: 9c81a276656bebb32492934331606bc9adf83a4e
+  links: []
+  symbols: config/GF7J01/m7/symbols.txt
+  splits: config/GF7J01/m7/splits.txt
+- object: files/m8.rel
+  hash: 8f842352314700035903dc8acd1bdffd0deb7a4c
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m8/symbols.txt
+  splits: config/GF7J01/m8/splits.txt
+- object: files/m9.rel
+  hash: b1b497d1295a5eba4413e9ef9beee7d910c8ada4
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/m9/symbols.txt
+  splits: config/GF7J01/m9/splits.txt
+- object: files/mb01a.rel
+  hash: 4bf0af3ced6c1e3d7144a67215b594947d2f42c6
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mb01a/symbols.txt
+  splits: config/GF7J01/mb01a/splits.txt
+- object: files/mb01b.rel
+  hash: e127d3a0e009ed9fad65949b997b18676c6f09b5
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mb01b/symbols.txt
+  splits: config/GF7J01/mb01b/splits.txt
+- object: files/mb02.rel
+  hash: 78b61bf93dbd4448fa0c67999225d8cfbb5ce9ce
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mb02/symbols.txt
+  splits: config/GF7J01/mb02/splits.txt
+- object: files/mb05.rel
+  hash: 9984b174ad6bb237046ff1d3ba4c57ec2dd4f112
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb10a, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mb05/symbols.txt
+  splits: config/GF7J01/mb05/splits.txt
+- object: files/mb10a.rel
+  hash: 48551e668486cf0b8ca1e45aa5a6cca1f17d1b9f
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mbg0, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mb10a/symbols.txt
+  splits: config/GF7J01/mb10a/splits.txt
+- object: files/mbg0.rel
+  hash: f4f36221ad431361cac95d75613e9fdde60c35d1
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg1, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mbg0/symbols.txt
+  splits: config/GF7J01/mbg0/splits.txt
+- object: files/mbg1.rel
+  hash: 0315ddaa916c1f360d4322eab92b69876cc4c57c
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg2, md0, md1, md2]
+  symbols: config/GF7J01/mbg1/symbols.txt
+  splits: config/GF7J01/mbg1/splits.txt
+- object: files/mbg2.rel
+  hash: b8ab5543b58a84e3f8f37da673792aee27a91e96
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, md0, md1, md2]
+  symbols: config/GF7J01/mbg2/symbols.txt
+  splits: config/GF7J01/mbg2/splits.txt
+- object: files/md0.rel
+  hash: 8a73037f164a1c239f190026a382fd50d44acf52
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md1, md2]
+  symbols: config/GF7J01/md0/symbols.txt
+  splits: config/GF7J01/md0/splits.txt
+- object: files/md1.rel
+  hash: b0497593d3dbed1c77e662cef664ef0cf33ce4b3
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md2]
+  symbols: config/GF7J01/md1/symbols.txt
+  splits: config/GF7J01/md1/splits.txt
+- object: files/md2.rel
+  hash: 123939ae2e0cc7cc7ce417b2d673f1afb0b1cb21
+  links: [m0, m1, m10, m2, m3, m4, m5, m6, m8, m9, mb01a, mb01b, mb02, mb05, mb10a, mbg0, mbg1, mbg2, md0, md1]
+  symbols: config/GF7J01/md2/symbols.txt
+  splits: config/GF7J01/md2/splits.txt
