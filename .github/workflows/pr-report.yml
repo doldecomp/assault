@@ -1,0 +1,88 @@
+name: PR report
+
+# Comments on pull requests with the progress changes, comparing the PR's
+# report against the report from the main commit it was merged onto.
+#
+# This runs from the default branch with write access, so it never runs code
+# from the PR. It only reads the JSON artifacts uploaded by the PR's Build run,
+# and doesn't trust anything in them.
+
+on:
+  workflow_run:
+    workflows: [Build]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  comment:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: write
+    concurrency:
+      group: pr-report-${{ github.event.workflow_run.head_repository.full_name }}-${{ github.event.workflow_run.head_branch }}
+
+    steps:
+    # Checkout the default branch (not the PR)
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Post report
+      env:
+        GH_TOKEN: ${{ github.token }}
+        GH_REPO: ${{ github.repository }}
+        RUN_ID: ${{ github.event.workflow_run.id }}
+        HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+      run: |
+        set -euo pipefail
+        cd "$RUNNER_TEMP"
+
+        # Find the PR, and check it still points at the commit that was built
+        gh run download "$RUN_ID" -n pr_info -D pr_info
+        pr=$(jq -r '.number' pr_info/pr.json)
+        base=$(jq -r '.base_sha' pr_info/pr.json)
+        if ! [[ $pr =~ ^[0-9]+$ && $base =~ ^[0-9a-f]{40}$ ]]; then
+          echo "Invalid PR info"
+          exit 1
+        fi
+        if [ "$(gh api "repos/$GH_REPO/pulls/$pr" --jq .head.sha)" != "$HEAD_SHA" ]; then
+          echo "PR #$pr is no longer at $HEAD_SHA, skipping"
+          exit 0
+        fi
+
+        # Find the main build of the base commit, waiting for it if needed
+        base_run=$(gh run list -w Build -b main -e push -c "$base" -L 1 \
+            --json databaseId --jq '.[0].databaseId // empty')
+        if [ -n "$base_run" ]; then
+          gh run watch "$base_run" --exit-status > /dev/null \
+            && gh run download "$base_run" -p '*_report' -D base \
+            || echo "No reports from base run $base_run"
+        else
+          echo "No main build found for $base"
+        fi
+        gh run download "$RUN_ID" -p '*_report' -D head
+
+        {
+          echo "<!-- pr-report -->"
+          for dir in head/*_report; do
+            version=$(basename "$dir" _report)
+            python3 "$GITHUB_WORKSPACE/tools/pr_report.py" "$version" \
+                "base/${version}_report/report.json" "$dir/report.json" \
+                --base-sha "$base" --head-sha "$HEAD_SHA"
+          done
+        } > body.md
+
+        # Update our earlier comment on the PR, or add one
+        ids=$(gh api "repos/$GH_REPO/issues/$pr/comments" --paginate --jq \
+            '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- pr-report -->"))) | .id')
+        comment=${ids%%$'\n'*}
+        if [ -n "$comment" ]; then
+          gh api -X PATCH "repos/$GH_REPO/issues/comments/$comment" -F body=@body.md > /dev/null
+        else
+          gh api "repos/$GH_REPO/issues/$pr/comments" -F body=@body.md > /dev/null
+        fi

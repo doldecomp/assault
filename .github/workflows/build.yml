@@ -71,6 +71,24 @@ jobs:
         name: ${{ matrix.version }}_report
         path: build/${{ matrix.version }}/report.json
 
+    # Record the PR number and the main commit it was merged onto
+    # (the first parent of the merge commit being built) for the PR report workflow
+    - name: Save PR info
+      if: github.event_name == 'pull_request' && strategy.job-index == 0
+      env:
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        mkdir -p pr_info
+        printf '{"number": %d, "base_sha": "%s"}\n' "$PR_NUMBER" "$(git rev-parse HEAD^1)" \
+            > pr_info/pr.json
+
+    - name: Upload PR info
+      if: github.event_name == 'pull_request' && strategy.job-index == 0
+      uses: actions/upload-artifact@v4
+      with:
+        name: pr_info
+        path: pr_info/pr.json
+
   progress:
     # Publish progress badges to the `progress` branch.
     # The README badges read from there.
