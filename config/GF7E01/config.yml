@@ -8,8 +8,9 @@ splits: config/GF7E01/splits.txt
 # 8 bytes too early. The DOL contains "MetroTRK for GAMECUBE v2.6".
 mw_comment_version: 10
 
-# m7.rel and m009.rel are also on the disc, but they share module ID 11
-# with m8.rel, so they are left out for now.
+# These two are excluded
+# - m009.rel seems to expect an older version of the game (where the main.dol file is larger)
+# - m7.rel can't find symbol lbl_802EB3B0
 modules:
 - object: files/m0.rel
   hash: dc26f0d45910308ab27fa4e7b9de0cad5a0316a1
