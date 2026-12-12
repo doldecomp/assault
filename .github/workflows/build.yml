@@ -102,13 +102,23 @@ jobs:
           python3 tools/progress_badges.py "$report" "$RUNNER_TEMP/progress/$version"
         done
 
-    # Replace the `progress` branch with the new badges
+    # Commit the new badges on top of the existing `progress` branch
     - name: Publish badges
-      working-directory: ${{ runner.temp }}/progress
       run: |
-        git init -q -b progress
-        git add .
+        dest="$RUNNER_TEMP/publish"
+        if git fetch -q --depth=1 origin progress; then
+          git worktree add -q -B progress "$dest" FETCH_HEAD
+        else
+          git worktree add -q --orphan -b progress "$dest"
+        fi
+        rsync -a --delete --exclude .git "$RUNNER_TEMP/progress/" "$dest/"
+        cd "$dest"
+        git add -A
+        if git diff --cached --quiet; then
+          echo "Progress unchanged, nothing to publish"
+          exit 0
+        fi
         git -c user.name="github-actions[bot]" \
             -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Update progress for ${{ github.sha }}"
-        git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" progress
+        git push -q origin progress
