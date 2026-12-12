@@ -30,6 +30,8 @@ from tools.project import (
 DEFAULT_VERSION = 0
 VERSIONS = [
     "GF7E01",  # 0
+    "GF7J01",  # 1
+    "GF7P01",  # 2
 ]
 
 parser = argparse.ArgumentParser()
