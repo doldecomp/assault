@@ -5,6 +5,6 @@
 #include "globals/VsModeData.h"
 
 u8 isSureShotScuffle() {
-  u8 result = ((g_GameState.isVersusMode == TRUE) && (g_VsModeData.gameMode == MODE_SURE_SHOT));
-  return result & 0xFF;
+  return (g_GameState.isVersusMode == TRUE) &&
+         (g_VsModeData.gameMode == MODE_SURE_SHOT);
 }

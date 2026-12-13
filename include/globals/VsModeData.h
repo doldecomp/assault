@@ -19,9 +19,9 @@ typedef enum GameMode {
 //   - JAPAN: ???
 //   - PAL: ???
 typedef struct g_VsModeDataStruct {
-  u8 unknown_1[0x5];             // +0x000
+  u8 unk_000[0x5];               // +0x000
   u8 gameMode;                   // +0x006
-  u8 unknown_2[0x1F6];           // +0x007
+  u8 unk_007[0x1F6];             // +0x007
 } g_VsModeDataStruct;
 
 extern g_VsModeDataStruct g_VsModeData;
