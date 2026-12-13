@@ -200,7 +200,6 @@ cflags_base = [
     "-align powerpc",
     "-enum int",
     "-fp hardware",
-    "-Cpp_exceptions off",
     "-O4,p",
     "-inline auto",
     '-pragma "cats off"',
@@ -232,9 +231,17 @@ elif args.warn == "off":
 elif args.warn == "error":
     cflags_base.append("-W error")
 
+# Main DOL game code
+cflags_main = [
+    *cflags_base,
+    "-Cpp_exceptions on",
+    "-i include/libc",
+]
+
 # Metrowerks library flags
 cflags_runtime = [
     *cflags_base,
+    "-Cpp_exceptions off",
     "-use_lmw_stmw on",
     "-str reuse,pool,readonly",
     "-gccinc",
@@ -245,6 +252,7 @@ cflags_runtime = [
 # REL flags
 cflags_rel = [
     *cflags_base,
+    "-Cpp_exceptions off",
     "-sdata 0",
     "-sdata2 0",
 ]
@@ -312,6 +320,15 @@ def MatchingFor(*versions):
 config.warn_missing_config = True
 config.warn_missing_source = False
 config.libs = [
+    {
+        "lib": "main",
+        "mw_version": "GC/2.6",
+        "cflags": cflags_main,
+        "progress_category": "game",
+        "objects": [
+            Object(Matching, "main/random.cpp"),
+        ],
+    },
     {
         "lib": "Runtime.PPCEABI.H",
         "mw_version": config.linker_version,

@@ -13,6 +13,10 @@ Sections:
 	.sdata2     type:rodata align:32
 	.sbss2      type:bss align:4
 
+main/random.cpp:
+	.text       start:0x80015AB8 end:0x80015B38
+	.bss        start:0x80299718 end:0x80299748
+
 dolphin/base/PPCArch.c:
 	.text       start:0x8012D438 end:0x8012D54C
 
