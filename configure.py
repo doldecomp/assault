@@ -327,6 +327,7 @@ config.libs = [
         "progress_category": "game",
         "objects": [
             Object(Matching, "main/random.cpp"),
+            Object(Matching, "main/temp.cpp"),
         ],
     },
     {

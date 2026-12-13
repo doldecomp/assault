@@ -17,6 +17,9 @@ main/random.cpp:
 	.text       start:0x80015AB8 end:0x80015B38
 	.bss        start:0x80299718 end:0x80299748
 
+main/temp.cpp:
+	.text       start:0x8001E258 end:0x8001E290
+
 dolphin/base/PPCArch.c:
 	.text       start:0x8012D438 end:0x8012D54C
 
