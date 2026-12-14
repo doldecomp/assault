@@ -34,8 +34,8 @@ typedef enum PlayerControlType {
 
 typedef enum PlayerHandicap {
   PLAYER_HANDICAP_NONE = 0,
-  PLAYER_CONTROLS_LOW = 1,
-  PLAYER_CONTROLS_HIGH = 2
+  PLAYER_HANDICAP_LOW = 1,
+  PLAYER_HANDICAP_HIGH = 2
 };
 
 // 72 (0x48) bytes in length.
