@@ -475,8 +475,959 @@ dolphin/gd/GDBase.c:
 	.text       start:0x8018188C end:0x801819CC
 	.sbss       start:0x80386AF0 end:0x80386AF8
 
+libadxgca/crimw/dev/adx/src/adxt/adx_inis.c:
+	.text       start:0x80197C54 end:0x80197F0C
+	.rodata     start:0x80216910 end:0x80216960
+	.data       start:0x80296F90 end:0x80296F98
+	.bss        start:0x8034AEA0 end:0x8034BAB8
+
+libadxgca/crimw/dev/adx/src/adxt/adx_sjd.c:
+	.text       start:0x80197F0C end:0x80199218
+	.rodata     start:0x80216960 end:0x802169A8
+	.bss        start:0x8034BAB8 end:0x8034C540
+
+libadxgca/crimw/dev/adx/src/adxt/adx_bwav.c:
+	.text       start:0x80199218 end:0x8019A0A0
+	.rodata     start:0x802169A8 end:0x802169C8
+	.data       start:0x80296F98 end:0x80296FA0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_bahx.c:
+	.text       start:0x8019A0A0 end:0x8019A1AC
+	.bss        start:0x8034C540 end:0x8034C550
+
+libadxgca/crimw/dev/adx/src/adxt/adx_baif.c:
+	.text       start:0x8019A1AC end:0x8019AD24
+	.rodata     start:0x802169C8 end:0x802169D8
+
+libadxgca/crimw/dev/adx/src/adxt/adx_bau.c:
+	.text       start:0x8019AD24 end:0x8019BBFC
+	.rodata     start:0x802169D8 end:0x802169E8
+	.data       start:0x80296FA0 end:0x802971A0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_bsc.c:
+	.text       start:0x8019BBFC end:0x8019D484
+	.rodata     start:0x802169E8 end:0x80217270
+	.bss        start:0x8034C550 end:0x8034D4F0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_bsps.c:
+	.text       start:0x8019D484 end:0x8019D9A0
+	.rodata     start:0x80217270 end:0x80217278
+
+libadxgca/crimw/dev/adx/src/adxt/adx_amp.c:
+	.text       start:0x8019D9A0 end:0x8019DBB0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_crs.c:
+	.text       start:0x8019DBB0 end:0x8019DC00
+	.bss        start:0x8034D4F0 end:0x8034D4F8
+
+libadxgca/crimw/dev/adx/src/adxt/adx_dcd.c:
+	.text       start:0x8019DC00 end:0x8019E4A0
+	.rodata     start:0x80217278 end:0x802172C0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_dcd3.c:
+	.text       start:0x8019E4A0 end:0x8019E4AC
+	.bss        start:0x8034D4F8 end:0x8034D500
+
+libadxgca/crimw/dev/adx/src/adxt/adx_errs.c:
+	.text       start:0x8019E4AC end:0x8019EAFC
+	.rodata     start:0x802172C0 end:0x802172C8
+	.bss        start:0x8034D500 end:0x8034D628
+
+libadxgca/crimw/dev/adx/src/adxt/adx_fsvr.c:
+	.text       start:0x8019EAFC end:0x8019EB9C
+	.bss        start:0x8034D628 end:0x8034D630
+
+libadxgca/crimw/dev/adx/src/adxt/adx_insh.c:
+	.text       start:0x8019EB9C end:0x8019ED44
+	.bss        start:0x8034D630 end:0x8034DA70
+
+libadxgca/crimw/dev/adx/src/adxt/adx_sfa.c:
+	.text       start:0x8019ED44 end:0x8019ED74
+	.bss        start:0x8034DA70 end:0x8034DA78
+
+libadxgca/crimw/dev/adx/src/adxt/adx_sje.c:
+	.text       start:0x8019ED74 end:0x801A0F3C
+	.rodata     start:0x802172C8 end:0x802172E0
+	.data       start:0x802971A0 end:0x802971A8
+	.bss        start:0x8034DA78 end:0x8034FC08
+
+libadxgca/crimw/dev/adx/src/adxt/adx_stmc.c:
+	.text       start:0x801A0F3C end:0x801A1FE4
+	.rodata     start:0x802172E0 end:0x80217310
+	.data       start:0x802971A8 end:0x802971B8
+	.bss        start:0x8034FC08 end:0x80350B18
+
+libadxgca/crimw/dev/adx/src/adxt/adx_tlk.c:
+	.text       start:0x801A1FE4 end:0x801A3A1C
+	.rodata     start:0x80217310 end:0x80217A48
+	.data       start:0x802971B8 end:0x802971C0
+	.bss        start:0x80350B18 end:0x80350B70
+
+libadxgca/crimw/dev/adx/src/adxt/adx_tsvr.c:
+	.text       start:0x801A3A1C end:0x801A48D4
+	.rodata     start:0x80217A48 end:0x80217AE0
+	.bss        start:0x80350B70 end:0x80350B80
+
+libadxgca/crimw/dev/adx/src/adxt/adx_xpnd.c:
+	.text       start:0x801A48D4 end:0x801A4D48
+	.bss        start:0x80350B80 end:0x80350F48
+
+libadxgca/crimw/dev/adx/src/adxt/srcgc/adx_mgc.c:
+	.text       start:0x801A4D48 end:0x801A5460
+	.rodata     start:0x80217AE0 end:0x80217B48
+	.data       start:0x802971C0 end:0x802971E0
+	.bss        start:0x80350F48 end:0x80358BF8
+
+libadxgca/crimw/dev/adx/src/adxt/srcgc/adx_gc.c:
+	.text       start:0x801A5460 end:0x801A5484
+
+libadxgca/crimw/dev/adx/src/adxt/srcgc/adx_rnaa.c:
+	.text       start:0x801A5484 end:0x801A56F0
+
+libadxgca/crimw/dev/adx/src/adxt/adx_dcd5.c:
+	.text       start:0x801A56F0 end:0x801A5DF8
+	.rodata     start:0x80217B48 end:0x80217B88
+
+libadxgca/crimw/dev/adx/src/adxf/adx_fini.c:
+	.text       start:0x801A5DF8 end:0x801A5F40
+	.rodata     start:0x80217B88 end:0x80217BC0
+	.bss        start:0x80358BF8 end:0x80359570
+
+libadxgca/crimw/dev/adx/src/adxf/adx_fcch.c:
+	.text       start:0x801A5F40 end:0x801A5F60
+
+libadxgca/crimw/dev/adx/src/adxf/adx_fs.c:
+	.text       start:0x801A5F60 end:0x801A6DF4
+	.rodata     start:0x80217BC0 end:0x802181E8
+	.bss        start:0x80359570 end:0x80359578
+
+libadxgca/crimw/dev/adx/src/cvfs/cri_cvfs.c:
+	.text       start:0x801A6DF4 end:0x801A8084
+	.rodata     start:0x802181E8 end:0x80218DA8
+	.bss        start:0x80359578 end:0x80359A00
+
+libadxgca/crimw/dev/adx/src/lsc/lsc_err.c:
+	.text       start:0x801A8084 end:0x801A8178
+	.bss        start:0x80359A00 end:0x80359B08
+
+libadxgca/crimw/dev/adx/src/lsc/lsc_crs.c:
+	.text       start:0x801A8178 end:0x801A81B8
+
+libadxgca/crimw/dev/adx/src/lsc/lsc.c:
+	.text       start:0x801A81B8 end:0x801A88A8
+	.rodata     start:0x80218DA8 end:0x80218E70
+	.bss        start:0x80359B08 end:0x80359B18
+
+libadxgca/crimw/dev/adx/src/lsc/lsc_ini.c:
+	.text       start:0x801A88A8 end:0x801A89C4
+	.rodata     start:0x80218E70 end:0x80218EA8
+	.bss        start:0x80359B18 end:0x8035E220
+
+libadxgca/crimw/dev/adx/src/lsc/lsc_svr.c:
+	.text       start:0x801A89C4 end:0x801A8CE4
+	.rodata     start:0x80218EA8 end:0x80218F00
+
+libadxgca/crimw/dev/adx/src/sj/sj_crs.c:
+	.text       start:0x801A8CE4 end:0x801A8D7C
+	.bss        start:0x8035E220 end:0x8035E228
+
+libadxgca/crimw/dev/adx/src/sj/sj_mem.c:
+	.text       start:0x801A8D7C end:0x801A9744
+	.rodata     start:0x80218F00 end:0x802192E8
+	.data       start:0x802971E0 end:0x80297210
+	.bss        start:0x8035E228 end:0x8035E6B0
+
+libadxgca/crimw/dev/adx/src/sj/sj_rbf.c:
+	.text       start:0x801A9744 end:0x801AA57C
+	.rodata     start:0x802192E8 end:0x80219848
+	.data       start:0x80297210 end:0x80297240
+	.bss        start:0x8035E6B0 end:0x803626B8
+
+libadxgca/crimw/dev/adx/src/sj/sj_uni.c:
+	.text       start:0x801AA57C end:0x801AA628
+	.bss        start:0x803626B8 end:0x803632C0
+
+libadxgca/crimw/dev/adx/src/sj/sj_utl.c:
+	.text       start:0x801AA628 end:0x801AA8A0
+	.data       start:0x80297240 end:0x80297400
+
+libadxgca/crimw/dev/adx/src/sj/sj_err.c:
+	.text       start:0x801AA8A0 end:0x801AA8C0
+
+libadxgca/crimw/dev/adx/src/svm/svm.c:
+	.text       start:0x801AA8C0 end:0x801AB68C
+	.rodata     start:0x80219848 end:0x802199F0
+	.bss        start:0x803632C0 end:0x80363598
+
+libadxgca/crimw/dev/adx/src/axrna/rna_err.c:
+	.text       start:0x801AB68C end:0x801AB6F8
+	.bss        start:0x80363598 end:0x803636A0
+
+libadxgca/crimw/dev/adx/src/axrna/rna_crs.c:
+	.text       start:0x801AB6F8 end:0x801AB738
+
+libadxgca/crimw/dev/adx/src/axrna/ax_rna.c:
+	.text       start:0x801AB738 end:0x801ACF68
+	.rodata     start:0x802199F0 end:0x80219BE8
+	.data       start:0x80297400 end:0x80297480
+	.bss        start:0x803636A0 end:0x803655F8
+
+libadxgca/crimw/dev/adx/src/axrna/rna_res.c:
+	.text       start:0x801ACF68 end:0x801AD398
+	.rodata     start:0x80219BE8 end:0x80219C38
+	.bss        start:0x803655F8 end:0x80365790
+
+libmwsfdg/crimw/dev/sofdec/src/sud/sud_lib.c:
+	.text       start:0x801AD398 end:0x801AD550
+	.rodata     start:0x80219C38 end:0x80219C88
+	.bss        start:0x80365790 end:0x80365798
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_set.c:
+	.text       start:0x801AD550 end:0x801AD658
+	.rodata     start:0x80219C88 end:0x80219C98
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_cnv.c:
+	.text       start:0x801AD658 end:0x801ADC2C
+	.rodata     start:0x80219C98 end:0x80219D10
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_inf.c:
+	.text       start:0x801ADC2C end:0x801ADC34
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_lib.c:
+	.text       start:0x801ADC34 end:0x801AE05C
+	.rodata     start:0x80219D10 end:0x80219DB0
+	.bss        start:0x80365798 end:0x80365B90
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_alp.c:
+	.text       start:0x801AE05C end:0x801AE208
+	.bss        start:0x80365B90 end:0x80365C58
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_zmv.c:
+	.text       start:0x801AE208 end:0x801AF3A8
+	.rodata     start:0x80219DB0 end:0x80219EF0
+	.bss        start:0x80365C58 end:0x80365EC8
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_sud.c:
+	.text       start:0x801AF3A8 end:0x801AF44C
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_cnv_to_ARGB8888PLN.c:
+	.text       start:0x801AF44C end:0x801AF4EC
+	.rodata     start:0x80219EF0 end:0x80219F30
+
+libmwsfdg/crimw/dev/sofdec/src/sfx/sfx_YCC420PLN_to_ARGB8888PLN.c:
+	.text       start:0x801AF4EC end:0x801AFEB0
+	.rodata     start:0x80219F30 end:0x80219F60
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/dct/dct_ac.c:
+	.text       start:0x801AFEB0 end:0x801B028C
+	.rodata     start:0x80219F60 end:0x80219F88
+	.bss        start:0x80365EC8 end:0x803662D0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/dct/dct_ver.c:
+	.text       start:0x801B028C end:0x801B02A0
+	.rodata     start:0x80219F88 end:0x80219FE0
+	.bss        start:0x803662D0 end:0x803662D8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/dct/dct_fsri.c:
+	.text       start:0x801B02A0 end:0x801B0C68
+	.rodata     start:0x80219FE0 end:0x8021A038
+	.data       start:0x80297480 end:0x802974B0
+	.bss        start:0x803662D8 end:0x8036A4E0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/memcpy/mcp_not.c:
+	.text       start:0x801B0C68 end:0x801B0C88
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mps/mps_dec.c:
+	.text       start:0x801B0C88 end:0x801B1F08
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mps/mps_del.c:
+	.text       start:0x801B1F08 end:0x801B1F84
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mps/mps_get.c:
+	.text       start:0x801B1F84 end:0x801B21B8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mps/mps_lib.c:
+	.text       start:0x801B21B8 end:0x801B2768
+	.rodata     start:0x8021A038 end:0x8021A090
+	.bss        start:0x8036A4E0 end:0x8036A4F0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_bdec.c:
+	.text       start:0x801B2768 end:0x801B2A6C
+	.rodata     start:0x8021A090 end:0x8021A150
+	.bss        start:0x8036A4F0 end:0x8036A570
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_cdec.c:
+	.text       start:0x801B2A6C end:0x801B2F70
+	.rodata     start:0x8021A150 end:0x8021A158
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_cmc.c:
+	.text       start:0x801B2F70 end:0x801B30A4
+	.bss        start:0x8036A570 end:0x8036A590
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_dec.c:
+	.text       start:0x801B30A4 end:0x801B46BC
+	.rodata     start:0x8021A158 end:0x8021A160
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_deli.c:
+	.text       start:0x801B46BC end:0x801B4958
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_emp.c:
+	.text       start:0x801B4958 end:0x801B4FC4
+	.data       start:0x802974B0 end:0x802974F8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_err.c:
+	.text       start:0x801B4FC4 end:0x801B5114
+	.bss        start:0x8036A590 end:0x8036A5A8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_frm.c:
+	.text       start:0x801B5114 end:0x801B5330
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_get.c:
+	.text       start:0x801B5330 end:0x801B5548
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_hdec.c:
+	.text       start:0x801B5548 end:0x801B73DC
+	.rodata     start:0x8021A160 end:0x8021A188
+	.bss        start:0x8036A5A8 end:0x8036A698
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_lib.c:
+	.text       start:0x801B73DC end:0x801B7E30
+	.rodata     start:0x8021A188 end:0x8021A238
+	.bss        start:0x8036A698 end:0x8036AB10
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_mc.c:
+	.text       start:0x801B7E30 end:0x801B8AF8
+	.rodata     start:0x8021A238 end:0x8021A248
+	.data       start:0x802974F8 end:0x80297518
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_vlc.c:
+	.text       start:0x801B8AF8 end:0x801BBB80
+	.rodata     start:0x8021A248 end:0x8021A2F8
+	.bss        start:0x8036AB10 end:0x8036C168
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_umc.c:
+	.text       start:0x801BBB80 end:0x801BD0EC
+	.rodata     start:0x8021A2F8 end:0x8021A300
+	.bss        start:0x8036C168 end:0x8036C1A8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_mcy.c:
+	.text       start:0x801BD0EC end:0x801BE2D4
+	.rodata     start:0x8021A300 end:0x8021A310
+	.data       start:0x80297518 end:0x80297538
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpv_m2v.c:
+	.text       start:0x801BE2D4 end:0x801BE2FC
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/mpv/mpvabdec.c:
+	.text       start:0x801BE2FC end:0x801CABCC
+	.rodata     start:0x8021A310 end:0x8021A328
+	.data       start:0x80297538 end:0x80298138
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_adxt.c:
+	.text       start:0x801CABCC end:0x801CC14C
+	.rodata     start:0x8021A328 end:0x8021A388
+	.bss        start:0x8036C1A8 end:0x8036C1D0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_aoap.c:
+	.text       start:0x801CC14C end:0x801CC744
+	.rodata     start:0x8021A388 end:0x8021A3C0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_buf.c:
+	.text       start:0x801CC744 end:0x801CDC9C
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_con.c:
+	.text       start:0x801CDC9C end:0x801CDFBC
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_hds.c:
+	.text       start:0x801CDFBC end:0x801CEA04
+	.bss        start:0x8036C1D0 end:0x8036C3D8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_lib.c:
+	.text       start:0x801CEA04 end:0x801CEE2C
+	.rodata     start:0x8021A3C0 end:0x8021A418
+	.bss        start:0x8036C3D8 end:0x8036C610
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_mem.c:
+	.text       start:0x801CEE2C end:0x801CEF48
+	.rodata     start:0x8021A418 end:0x8021A450
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_mps.c:
+	.text       start:0x801CEF48 end:0x801D0C20
+	.rodata     start:0x8021A450 end:0x8021A498
+	.bss        start:0x8036C610 end:0x8036CE28
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_mpv.c:
+	.text       start:0x801D0C20 end:0x801D5F28
+	.rodata     start:0x8021A498 end:0x8021A538
+	.bss        start:0x8036CE28 end:0x8037EEC8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_mpvf.c:
+	.text       start:0x801D5F28 end:0x801D6604
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_pl2.c:
+	.text       start:0x801D6604 end:0x801D6A34
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_ply.c:
+	.text       start:0x801D6A34 end:0x801D881C
+	.rodata     start:0x8021A538 end:0x8021A6D0
+	.data       start:0x80298138 end:0x80298158
+	.bss        start:0x8037EEC8 end:0x8037EED8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_pts.c:
+	.text       start:0x801D881C end:0x801D8B90
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_see.c:
+	.text       start:0x801D8B90 end:0x801D93E0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_set.c:
+	.text       start:0x801D93E0 end:0x801D97E4
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_tim.c:
+	.text       start:0x801D97E4 end:0x801DB13C
+	.rodata     start:0x8021A6D0 end:0x8021A750
+	.bss        start:0x8037EED8 end:0x8037EEF0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_trn.c:
+	.text       start:0x801DB13C end:0x801DB828
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_uo.c:
+	.text       start:0x801DB828 end:0x801DBADC
+	.rodata     start:0x8021A750 end:0x8021A788
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_vom.c:
+	.text       start:0x801DBADC end:0x801DBD24
+	.rodata     start:0x8021A788 end:0x8021A7C0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_tmr.c:
+	.text       start:0x801DBD24 end:0x801DBDE8
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfd/sfd_tst.c:
+	.text       start:0x801DBDE8 end:0x801DCB00
+	.rodata     start:0x8021A7C0 end:0x8021A960
+	.bss        start:0x8037EEF0 end:0x8037EF08
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/sfh/sfh_main.c:
+	.text       start:0x801DCB00 end:0x801DF474
+	.rodata     start:0x8021A960 end:0x8021A9B8
+	.data       start:0x80298158 end:0x80298180
+	.bss        start:0x8037EF08 end:0x8037EF20
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/cmptime.c:
+	.text       start:0x801DF474 end:0x801DF4C0
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/memcpyd.c:
+	.text       start:0x801DF4C0 end:0x801DF584
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/memsetd.c:
+	.text       start:0x801DF584 end:0x801DF5FC
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/muldiv.c:
+	.text       start:0x801DF5FC end:0x801DF658
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/muldivr.c:
+	.text       start:0x801DF658 end:0x801DF7B4
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/uty_tmr.c:
+	.text       start:0x801DF7B4 end:0x801DF900
+	.bss        start:0x8037EF20 end:0x8037EF30
+
+libmwsfdg/crimw/dev/sofdec/src/sfdcore/uty/uty_ppc.c:
+	.text       start:0x801DF900 end:0x801DF968
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdfrm.c:
+	.text       start:0x801DF968 end:0x801E037C
+	.rodata     start:0x8021A9B8 end:0x8021ABB8
+	.data       start:0x80298180 end:0x802981A8
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdrna.c:
+	.text       start:0x801E037C end:0x801E040C
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdrsc.c:
+	.text       start:0x801E040C end:0x801E0414
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsl.c:
+	.text       start:0x801E0414 end:0x801E0514
+	.rodata     start:0x8021ABB8 end:0x8021AC10
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsvm.c:
+	.text       start:0x801E0514 end:0x801E07B8
+	.bss        start:0x8037EF30 end:0x8037F040
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwstm.c:
+	.text       start:0x801E07B8 end:0x801E0934
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsee.c:
+	.text       start:0x801E0934 end:0x801E0940
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsfx.c:
+	.text       start:0x801E0940 end:0x801E1238
+	.rodata     start:0x8021AC10 end:0x8021B150
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdcre.c:
+	.text       start:0x801E1238 end:0x801E3C5C
+	.rodata     start:0x8021B150 end:0x8021B678
+	.data       start:0x802981A8 end:0x80298300
+	.bss        start:0x8037F040 end:0x8037F0B0
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdlib.c:
+	.text       start:0x801E3C5C end:0x801E4218
+	.rodata     start:0x8021B678 end:0x8021B998
+	.bss        start:0x8037F0B0 end:0x80380838
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdply.c:
+	.text       start:0x801E4218 end:0x801E4EE8
+	.rodata     start:0x8021B998 end:0x8021BCA0
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdset.c:
+	.text       start:0x801E4EE8 end:0x801E5338
+	.rodata     start:0x8021BCA0 end:0x8021BE28
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsvr.c:
+	.text       start:0x801E5338 end:0x801E5BFC
+	.rodata     start:0x8021BE28 end:0x8021BF10
+	.bss        start:0x80380838 end:0x80380860
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfdsst.c:
+	.text       start:0x801E5BFC end:0x801E6234
+	.data       start:0x80298300 end:0x80298308
+
+libmwsfdg/crimw/dev/sofdec/src/mwply/mwsfx_ARGB8888PLN.c:
+	.text       start:0x801E6234 end:0x801E62E4
+	.rodata     start:0x8021BF10 end:0x8021BF78
+
+libmwsfdg/crimw/dev/sofdec/src/cft/srcgc/cftyp422_ppc.c:
+	.text       start:0x801E62E4 end:0x801E7964
+	.rodata     start:0x8021BF78 end:0x8021C000
+	.data       start:0x80298308 end:0x80298310
+	.bss        start:0x80380860 end:0x80381C88
+
+libmwsfdg/crimw/dev/sofdec/src/cft/srcgc/cftfx.c:
+	.text       start:0x801E7964 end:0x801E84F0
+	.rodata     start:0x8021C000 end:0x8021C020
+	.data       start:0x80298310 end:0x80298358
+	.bss        start:0x80381C88 end:0x80381FE0
+
+libmwsfdg/crimw/dev/sofdec/src/cft/srcgc/cftcoladj.c:
+	.text       start:0x801E84F0 end:0x801E8D48
+	.rodata     start:0x8021C020 end:0x8021C028
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/mainloop.c:
+	.text       start:0x801E8D48 end:0x801E8E40
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/nubevent.c:
+	.text       start:0x801E8E40 end:0x801E9068
+	.bss        start:0x80381FE0 end:0x80382008
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/nubinit.c:
+	.text       start:0x801E9068 end:0x801E9200
+	.rodata     start:0x8021C028 end:0x8021C058
+	.bss        start:0x80382008 end:0x80382010
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/msg.c:
+	.text       start:0x801E9200 end:0x801E9244
+	.rodata     start:0x8021C058 end:0x8021C080
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/msgbuf.c:
+	.text       start:0x801E9244 end:0x801E9A80
+	.rodata     start:0x8021C080 end:0x8021C0A0
+	.bss        start:0x80382010 end:0x803839C0
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/serpoll.c:
+	.text       start:0x801E9A80 end:0x801E9D38
+	.rodata     start:0x8021C0A0 end:0x8021C230
+	.bss        start:0x803839C0 end:0x803839D8
+	.sbss       start:0x80386BA8 end:0x80386BB0
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/usr_put.c:
+	.text       start:0x801E9D38 end:0x801E9DC4
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/dispatch.c:
+	.text       start:0x801E9DC4 end:0x801E9F3C
+	.rodata     start:0x8021C230 end:0x8021C270
+	.data       start:0x80298358 end:0x802983C8
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/msghndlr.c:
+	.text       start:0x801E9F3C end:0x801EAFAC
+	.rodata     start:0x8021C270 end:0x8021C458
+	.data       start:0x802983C8 end:0x80298400
+	.bss        start:0x803839D8 end:0x803839E0
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/support.c:
+	.text       start:0x801EAFAC end:0x801EB6C0
+	.rodata     start:0x8021C458 end:0x8021C500
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/mutex_TRK.c:
+	.text       start:0x801EB6C0 end:0x801EB6D8
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/notify.c:
+	.text       start:0x801EB6D8 end:0x801EB770
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Processor/ppc/Generic/flush_cache.c:
+	.text       start:0x801EB770 end:0x801EB7A8
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/mem_TRK.c:
+	.init       start:0x80003458 end:0x800034AC
+	.text       start:0x801EB7A8 end:0x801EB860
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Processor/ppc/Generic/targimpl.c:
+	.text       start:0x801EB860 end:0x801ED3F0
+	.rodata     start:0x8021C500 end:0x8021C598
+	.data       start:0x80298400 end:0x80298430
+	.bss        start:0x803839E0 end:0x80383F60
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Processor/ppc/Export/targsupp.s:
+	.text       start:0x801ED3F0 end:0x801ED410
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Processor/ppc/Generic/mpc_7xx_603e.c:
+	.text       start:0x801ED410 end:0x801ED780
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Processor/ppc/Generic/__exception.s:
+	.init       start:0x800034AC end:0x800053E0
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/dolphin_trk.c:
+	.init       start:0x800053E0 end:0x8000540C
+	.text       start:0x801ED780 end:0x801EDDBC
+	.data       start:0x80298430 end:0x80298470
+	.bss        start:0x80383F60 end:0x80383F68
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Portable/main_TRK.c:
+	.text       start:0x801EDDBC end:0x801EDE14
+	.rodata     start:0x8021C598 end:0x8021C5A8
+	.bss        start:0x80383F68 end:0x80383F70
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/dolphin_trk_glue.c:
+	.text       start:0x801EDE14 end:0x801EE36C
+	.rodata     start:0x8021C5A8 end:0x8021C6B0
+	.data       start:0x80298470 end:0x80298498
+	.bss        start:0x80383F70 end:0x80383F78
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/targcont.c:
+	.text       start:0x801EE36C end:0x801EE3A0
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/target_options.c:
+	.text       start:0x801EE3A0 end:0x801EE3BC
+	.bss        start:0x80383F78 end:0x80383F80
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Export/mslsupp.c:
+	.text       start:0x801EE3BC end:0x801EE5B8
+
+TRK_MINNOW_DOLPHIN/MetroTRK/Os/dolphin/UDP_Stubs.c:
+	.text       start:0x801EE5B8 end:0x801EE600
+
+TRK_MINNOW_DOLPHIN/runtime_libs/gamedev/cust_connection/cc/exi2/GCN/EXI2_DDH_GCN/main.c:
+	.text       start:0x801EE600 end:0x801EE944
+	.rodata     start:0x8021C6B0 end:0x8021C790
+	.bss        start:0x80383F80 end:0x803847A0
+	.sbss       start:0x80386BB0 end:0x80386BB8
+
+TRK_MINNOW_DOLPHIN/runtime_libs/gamedev/cust_connection/utils/common/CircleBuffer.c:
+	.text       start:0x801EE944 end:0x801EEBAC
+
+TRK_MINNOW_DOLPHIN/runtime_libs/gamedev/cust_connection/cc/exi2/GCN/EXI2_GDEV_GCN/main.c:
+	.text       start:0x801EEBAC end:0x801EEEF8
+	.rodata     start:0x8021C790 end:0x8021C870
+	.bss        start:0x803847A0 end:0x80384CC0
+	.sbss       start:0x80386BB8 end:0x80386BC0
+
+TRK_MINNOW_DOLPHIN/runtime_libs/gamedev/cust_connection/utils/common/MWTrace.c:
+	.text       start:0x801EEEF8 end:0x801EEF48
+
+TRK_MINNOW_DOLPHIN/runtime_libs/gamedev/cust_connection/utils/gc/MWCriticalSection_gc.c:
+	.text       start:0x801EEF48 end:0x801EEFA0
+
+Runtime.PPCEABI.H/__va_arg.c:
+	.text       start:0x801EEFA0 end:0x801EF068
+
+Runtime.PPCEABI.H/global_destructor_chain.c:
+	.text       start:0x801EF068 end:0x801EF0B0
+	.dtors      start:0x80200B28 end:0x80200B2C
+	.sbss       start:0x80386BC0 end:0x80386BC8
+
+Runtime.PPCEABI.H/CPlusLibPPC.cp:
+	.text       start:0x801EF0B0 end:0x801EF0E0
+
+Runtime.PPCEABI.H/NMWException.cp:
+	extab       start:0x80008B68 end:0x80008BF8
+	extabindex  start:0x8000DC9C end:0x8000DD14
+	.text       start:0x801EF0E0 end:0x801EF7D0
+	.rodata     start:0x8021C870 end:0x8021C8A0
+	.data       start:0x80298498 end:0x802984A8
+	.sdata      start:0x80385A60 end:0x80385A70
+
+Runtime.PPCEABI.H/ptmf.c:
+	.text       start:0x801EF7D0 end:0x801EF850
+
+Runtime.PPCEABI.H/MWRTTI.cp:
+	extab       start:0x80008BF8 end:0x80008C08
+	extabindex  start:0x8000DD14 end:0x8000DD2C
+	.text       start:0x801EF850 end:0x801EFB1C
+	.rodata     start:0x8021C8A0 end:0x8021C8F0
+	.data       start:0x802984A8 end:0x802984C8
+	.sdata      start:0x80385A70 end:0x80385A80
+
+Runtime.PPCEABI.H/runtime.c:
+	.text       start:0x801EFB1C end:0x801F02AC
+	.rodata     start:0x8021C8F0 end:0x8021C908
+
 Runtime.PPCEABI.H/__init_cpp_exceptions.cpp:
 	.text       start:0x801F02AC end:0x801F0328
 	.ctors      start:0x80200AE0 end:0x80200AE4
 	.dtors      start:0x80200B20 end:0x80200B28
 	.sdata      start:0x80385A80 end:0x80385A88
+
+Runtime.PPCEABI.H/Gecko_ExceptionPPC.cp:
+	extab       start:0x80008C08 end:0x80008C7C
+	extabindex  start:0x8000DD2C end:0x8000DD80
+	.text       start:0x801F0328 end:0x801F1760
+	.rodata     start:0x8021C908 end:0x8021C9A0
+	.data       start:0x802984C8 end:0x802985B0
+	.bss        start:0x80384CC0 end:0x80384CD0
+	.sdata      start:0x80385A88 end:0x80385A98
+
+Runtime.PPCEABI.H/GCN_mem_alloc.c:
+	.text       start:0x801F1760 end:0x801F18D0
+	.rodata     start:0x8021C9A0 end:0x8021CA18
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/abort_exit.c:
+	.text       start:0x801F18D0 end:0x801F1A5C
+	.bss        start:0x80384CD0 end:0x80384DD0
+	.sbss       start:0x80386BC8 end:0x80386BD8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/alloc.c:
+	.text       start:0x801F1A5C end:0x801F2934
+	.rodata     start:0x8021CA18 end:0x8021CA30
+	.bss        start:0x80384DD0 end:0x80384E08
+	.sbss       start:0x80386BD8 end:0x80386BE0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/errno.c:
+	.sbss       start:0x80386BE0 end:0x80386BE8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/ansi_files.c:
+	.text       start:0x801F2934 end:0x801F2A4C
+	.data       start:0x802985B0 end:0x802986F0
+	.bss        start:0x80384E08 end:0x80385108
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Src/ansi_fp.c:
+	.text       start:0x801F2A4C end:0x801F6028
+	.rodata     start:0x8021CA30 end:0x8021CB10
+	.data       start:0x802986F0 end:0x80298858
+	.sdata2     start:0x8038B0D0 end:0x8038B100
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/arith.c:
+	.text       start:0x801F6028 end:0x801F6048
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/buffer_io.c:
+	.text       start:0x801F6048 end:0x801F6140
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/PPC_EABI/SRC/critical_regions.gamecube.c:
+	.text       start:0x801F6140 end:0x801F614C
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/ctype.c:
+	.text       start:0x801F614C end:0x801F6170
+	.data       start:0x80298858 end:0x80298B58
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/locale.c:
+	.rodata     start:0x8021CB10 end:0x8021CB18
+	.data       start:0x80298B58 end:0x80298B90
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/direct_io.c:
+	.text       start:0x801F6170 end:0x801F64F8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/file_io.c:
+	.text       start:0x801F64F8 end:0x801F67EC
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/FILE_POS.c:
+	.text       start:0x801F67EC end:0x801F6BAC
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/mbstring.c:
+	.text       start:0x801F6BAC end:0x801F6ED0
+	.sdata2     start:0x8038B100 end:0x8038B108
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/mem.c:
+	.text       start:0x801F6ED0 end:0x801F7040
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/mem_funcs.c:
+	.text       start:0x801F7040 end:0x801F7310
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/misc_io.c:
+	.text       start:0x801F7310 end:0x801F7320
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/printf.c:
+	.text       start:0x801F7320 end:0x801F9500
+	.rodata     start:0x8021CB18 end:0x8021CB40
+	.data       start:0x80298B90 end:0x80298DC0
+	.sdata      start:0x80385A98 end:0x80385AA0
+	.sdata2     start:0x8038B108 end:0x8038B110
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/rand.c:
+	.text       start:0x801F9500 end:0x801F9520
+	.sdata      start:0x80385AA0 end:0x80385AA8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/float.c:
+	.sdata      start:0x80385AA8 end:0x80385AD8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/scanf.c:
+	.text       start:0x801F9520 end:0x801FA568
+	.rodata     start:0x8021CB40 end:0x8021CB68
+	.data       start:0x80298DC0 end:0x80298E90
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/signal.c:
+	.text       start:0x801FA568 end:0x801FA628
+	.bss        start:0x80385108 end:0x80385120
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/string.c:
+	.text       start:0x801FA628 end:0x801FA9B8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/strtold.c:
+	.text       start:0x801FA9B8 end:0x801FBB0C
+	.rodata     start:0x8021CB68 end:0x8021CBA0
+	.sdata2     start:0x8038B110 end:0x8038B128
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/strtoul.c:
+	.text       start:0x801FBB0C end:0x801FC440
+	.data       start:0x80298E90 end:0x80298F18
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common/Src/wchar_io.c:
+	.text       start:0x801FC440 end:0x801FC4C8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/PPC_EABI/SRC/uart_console_io_gcn.c:
+	.text       start:0x801FC4C8 end:0x801FC598
+	.sbss       start:0x80386BE8 end:0x80386BF0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_acos.c:
+	.text       start:0x801FC598 end:0x801FC7D4
+	.sdata2     start:0x8038B128 end:0x8038B1B0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_asin.c:
+	.text       start:0x801FC7D4 end:0x801FCA0C
+	.sdata2     start:0x8038B1B0 end:0x8038B238
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_atan2.c:
+	.text       start:0x801FCA0C end:0x801FCC9C
+	.sdata2     start:0x8038B238 end:0x8038B290
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_exp.c:
+	.text       start:0x801FCC9C end:0x801FCEC0
+	.rodata     start:0x8021CBA0 end:0x8021CBD0
+	.sdata2     start:0x8038B290 end:0x8038B308
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_fmod.c:
+	.text       start:0x801FCEC0 end:0x801FD1FC
+	.rodata     start:0x8021CBD0 end:0x8021CBE0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_log.c:
+	.text       start:0x801FD1FC end:0x801FD478
+	.sbss       start:0x80386BF0 end:0x80386BF8
+	.sdata2     start:0x8038B308 end:0x8038B388
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_pow.c:
+	.text       start:0x801FD478 end:0x801FDCA8
+	.rodata     start:0x8021CBE0 end:0x8021CC10
+	.sdata2     start:0x8038B388 end:0x8038B498
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_rem_pio2.c:
+	.text       start:0x801FDCA8 end:0x801FE048
+	.rodata     start:0x8021CC10 end:0x8021CD98
+	.sdata2     start:0x8038B498 end:0x8038B4F0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/k_cos.c:
+	.text       start:0x801FE048 end:0x801FE13C
+	.sdata2     start:0x8038B4F0 end:0x8038B538
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/k_rem_pio2.c:
+	.text       start:0x801FE13C end:0x801FEF90
+	.rodata     start:0x8021CD98 end:0x8021CDE8
+	.sdata2     start:0x8038B538 end:0x8038B578
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/k_sin.c:
+	.text       start:0x801FEF90 end:0x801FF030
+	.sdata2     start:0x8038B578 end:0x8038B5B0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/k_tan.c:
+	.text       start:0x801FF030 end:0x801FF244
+	.rodata     start:0x8021CDE8 end:0x8021CE50
+	.sdata2     start:0x8038B5B0 end:0x8038B5E8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_atan.c:
+	.text       start:0x801FF244 end:0x801FF45C
+	.rodata     start:0x8021CE50 end:0x8021CEE8
+	.sdata2     start:0x8038B5E8 end:0x8038B610
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_ceil.c:
+	.text       start:0x801FF45C end:0x801FF5A0
+	.sdata2     start:0x8038B610 end:0x8038B620
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_copysign.c:
+	.text       start:0x801FF5A0 end:0x801FF5C8
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_cos.c:
+	.text       start:0x801FF5C8 end:0x801FF69C
+	.sdata2     start:0x8038B620 end:0x8038B628
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_floor.c:
+	.text       start:0x801FF69C end:0x801FF7E4
+	.sdata2     start:0x8038B628 end:0x8038B638
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_frexp.c:
+	.text       start:0x801FF7E4 end:0x801FF870
+	.sdata2     start:0x8038B638 end:0x8038B640
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_ldexp.c:
+	.text       start:0x801FF870 end:0x801FFA34
+	.sdata2     start:0x8038B640 end:0x8038B668
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_modf.c:
+	.text       start:0x801FFA34 end:0x801FFB30
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_sin.c:
+	.text       start:0x801FFB30 end:0x801FFC08
+	.sdata2     start:0x8038B668 end:0x8038B670
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/s_tan.c:
+	.text       start:0x801FFC08 end:0x801FFC80
+	.sdata2     start:0x8038B670 end:0x8038B678
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_acos.c:
+	.text       start:0x801FFC80 end:0x801FFCA0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_asin.c:
+	.text       start:0x801FFCA0 end:0x801FFCC0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_atan2.c:
+	.text       start:0x801FFCC0 end:0x801FFCE0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_exp.c:
+	.text       start:0x801FFCE0 end:0x801FFD00
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_fmod.c:
+	.text       start:0x801FFD00 end:0x801FFD20
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_log.c:
+	.text       start:0x801FFD20 end:0x801FFD40
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_pow.c:
+	.text       start:0x801FFD40 end:0x801FFD60
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/e_sqrt.c:
+	.text       start:0x801FFD60 end:0x801FFF84
+	.sdata2     start:0x8038B678 end:0x8038B680
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/PPC_EABI/SRC/math_ppc.c:
+	.text       start:0x801FFF84 end:0x801FFFF0
+
+MSL_C.PPCEABI.bare.H/MSL/MSL_C/MSL_Common_Embedded/Math/Double_precision/w_sqrt.c:
+	.text       start:0x801FFFF0 end:0x80200010
+
+dolphin/amcstubs/AmcExi2Stubs.c:
+	.text       start:0x80200010 end:0x80200040
+
+dolphin/OdemuExi2/OdemuExi2Lib/DebuggerDriver.c:
+	.text       start:0x80200040 end:0x80200AC0
+	.sdata      start:0x80385AD8 end:0x80385AD9
+	.sbss       start:0x80386BF8 end:0x80386C0D
+
+dolphin/odenotstub/odenotstub.c:
+	.text       start:0x80200AC0 end:0x80200AC8
+
+Runtime.PPCEABI.H/__mem.c:
+	.init       start:0x8000540C end:0x80005544
