@@ -53,10 +53,9 @@ typedef struct PlayerInfo {
   u8 weaponHoldID;              // +0x0A (enum PlayerWeaponHoldID)
   u8 bombAmount;                // +0x0B
   u8 isClusterBomb;             // +0x0C
-  u8 unk_0D;                    // +0x0D
+  u8 isBombActive;                    // +0x0D
   u8 barrierAmount;             // +0x0E
   u8 unk_0F;                    // +0x0F
-
   u8 cameraFov;                 // +0x10 (might be wrong?)
   s8 isUsingSniperScope;        // +0x11
   s8 isCrosshairHidden;         // +0x12
