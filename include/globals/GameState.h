@@ -38,6 +38,12 @@ typedef enum PlayerHandicap {
   PLAYER_HANDICAP_HIGH = 2
 };
 
+typedef enum StageType {
+  STAGE_TYPE_ONRAILS = 0,
+  STAGE_TYPE_ALLRANGE = 1,
+  STAGE_TYPE_PLASMA_CANNON = 2
+};
+
 // 72 (0x48) bytes in length.
 // A lot of these are read only (meaning their value is set every frame)
 typedef struct PlayerInfo {
@@ -99,9 +105,28 @@ typedef struct PlayerSettings {
 typedef struct g_GameStateStruct {
   PlayerInfo players[4];        // +0x000 (0x802A2B60)
   PlayerSettings settings[4];   // +0x120 (0x802A2C80)
-  u8 unk_13C[0x1];              // +0x13C (0x802A2C9C)
+  u8 storySegment;				// +0x13C (0x802A2C9C)
   u8 isVersusMode;              // +0x13D (0x802A2C9D)
   u8 unk_13E[0x6E];             // +0x13E (0x802A2C9E)
+  u8 stageType;					// +0x13F (0x802A2C9F) (enum StageType)
+  u8 missionNumber; 			// +0x140 (0x802A2CA0)
+  u8 gameState;					// +0x142 (0x802A2CA2)
+  u8 p1CharacterSelection;		// +0x143 (0x802A2CA3)
+  u8 p2CharacterSelection;		// +0x144 (0x802A2CA4)
+  u8 p3CharacterSelection;		// +0x145 (0x802A2CA5)
+  u8 p4CharacterSelection;		// +0x146 (0x802A2CA6)
+  u8 unk_147;					// +0x147 (0x802A2CA7)
+  u16 isPaused;					// +0x148 (0x802A2CA8)
+  u16 unk_17A;					// +0x14A (0x802A2CAA)
+  u8 unk_17C;					// +0x14C (0x802A2CAC)
+  u8 unk_17D;					// +0x14D (0x802A2CAD)
+  u8 unk_17E;					// +0x14E (0x802A2CAE)
+  u8 unk_17F;					// +0x14F (0x802A2CAF)
+  u16 unk_180;					// +0x150 (0x802A2CB0)
+  u8 enabledPlayersMask;		// +0x152 (0x802A2CB2)
+  u8 enabledPlayersCount;		// +0x153 (0x802A2CB3)
+  u8 vehicleEnterExitFlag;		// +0x154 (0x802A2CB4)
+  
 };
 
 extern g_GameStateStruct g_GameState;
