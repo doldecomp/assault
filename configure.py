@@ -235,6 +235,8 @@ elif args.warn == "error":
 cflags_main = [
     *cflags_base,
     "-Cpp_exceptions on",
+    "-RTTI on",  # vtables point at local __RTTI__ objects in .sdata
+    "-str reuse,readonly",  # literals live in .sdata2 (<= 8 bytes) and .rodata
     "-i include/libc",
 ]
 
