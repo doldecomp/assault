@@ -44,8 +44,8 @@ typedef enum SpawnFlags {
 
 typedef struct playerStatistics {
     u16 Points;                          // +0x00
-    u16 Unk_1;                           // +0x02
-    u16 Unk_2;                           // +0x04
+    u16 Unk_02;                           // +0x02
+    u16 Unk_04;                           // +0x04
     u16 BlasterKills;                    // +0x06
     u16 ChargeBlasterGreenKills;         // +0x08
     u16 ChargeBlasterBlueKills;          // +0x0A
@@ -59,7 +59,7 @@ typedef struct playerStatistics {
     u16 FireBurstPodKills;               // +0x1A
     u16 MissileLauncherKills;            // +0x1C
     u16 GrenadeKills;                    // +0x1E
-    u16 Unk_3;                           // +0x20
+    u16 Unk_20;                           // +0x20
     u16 PredatorRocketKills;             // +0x22
     u16 DemonLauncherKills;              // +0x24
     u16 ArwingLaserKills;                // +0x26
@@ -97,7 +97,7 @@ typedef struct playerStatistics {
     u16 GoldRingsUsed;                   // +0x66
     u16 PlatinumRingsUsed;               // +0x68
     u16 PowerUpgradesUsed;               // +0x6A
-    u16 Unk_4;                           // +0x6C
+    u16 Unk_6C;                           // +0x6C
     u16 SelfDestructs;                   // +0x6E
     f32 CrownTimer;                      // +0x70
 } playerStatistics;                      // Size = 0x74
@@ -115,25 +115,25 @@ typedef struct g_VsModeDataStruct {
   u8 liveLimit;						// +0x004 (0x802A2E58)
   u8 gameMode;  					// +0x005 (0x802A2E59) (enum GameMode)
   u8 unk_006;						// +0x006 (0x802A2E5A)
-  u8 unk_007[0x1F6];            	// +0x007 (0x802A2E5B)
+  u8 unk_007;			          	// +0x007 (0x802A2E5B)
   u8 unk_008;						// +0x008 (0x802A2E5C)
-  u8 unk_009						// +0x009 (0x802A2E5D)
+  u8 unk_009;						// +0x009 (0x802A2E5D)
   u8 unk_00A;						// +0x00A (0x802A2E5E) (Padding?)
   u8 unk_00B;						// +0x00B (0x802A2E5F) (Padding?)
   f32 timeLimit;					// +0x00C (0x802A2E60)
   u8 unk_010; 						// +0x010 (0x802A2E64) (Player 2D Array)
   u8 unk_011;						// +0x011 (0x802A2E65)
-  u8 unk_012;						// +0x102 (0x802A2E66)
-  u8 unk_013;						// +0x103 (0x802A2E67)
-  u8 p1Team;						// +0x104 (0x802A2E68)
-  u8 p2Team;						// +0x105 (0x802A2E69)
-  u8 p3Team;						// +0x106 (0x802A2E6A)
-  u8 p4Team;						// +0x107 (0x802A2E6B)
-  f32 p1Timer;						// +0x104 (0x802A2E6C)
-  f32 p2Timer;						// +0x108 (0x802A2E70)
-  f32 p3Timer;						// +0x10C (0x802A2E74)
-  f32 p4Timer;						// +0x110 (0x802A2E78)
-  playerStatistics playerStats[4];	// p1-p4 stats blocks
+  u8 unk_012;						// +0x012 (0x802A2E66)
+  u8 unk_013;						// +0x013 (0x802A2E67)
+  u8 p1Team;						// +0x014 (0x802A2E68)
+  u8 p2Team;						// +0x015 (0x802A2E69)
+  u8 p3Team;						// +0x016 (0x802A2E6A)
+  u8 p4Team;						// +0x017 (0x802A2E6B)
+  f32 p1Timer;						// +0x014 (0x802A2E6C)
+  f32 p2Timer;						// +0x018 (0x802A2E70)
+  f32 p3Timer;						// +0x01C (0x802A2E74)
+  f32 p4Timer;						// +0x020 (0x802A2E78)
+  playerStatistics playerStats[4];	// +0x024 (0x802A2E78) p1-p4 stats blocks
   u32 Unk_1F8;						// +0x1F8 (0x802A304C) (Padding?)
 } g_VsModeDataStruct;
 
