@@ -21,24 +21,24 @@ typedef enum BattleType {
 };
 
 typedef enum PointLimit {
-	3_POINTS	= 0,
-	5_POINTS	= 1,
-	10_POINTS	= 2,
-	20_POINTS	= 3,
-	30_POINTS	= 4
+	LIMIT_3_POINTS	= 0,
+	LIMIT_5_POINTS	= 1,
+	LIMIT_10_POINTS	= 2,
+	LIMIT_20_POINTS	= 3,
+	LIMIT_30_POINTS	= 4
 };
 
 typedef enum TimeLimit {
-	5_MINUTES	= 0,
-	10_MINUTES	= 1,
-	15_MINUTES	= 2
+	TIME_5_MINUTES	= 0,
+	TIME_10_MINUTES	= 1,
+	TIME_15_MINUTES	= 2
 };
 
 typedef enum SpawnFlags {
-	PILOT 		= 0x1,
-	LANDMASTER	= 0x2,
-	ARWING		= 0x4,
-	WOLFEN		= 0x8
+	VS_RULES_PILOT 		= 0x1,
+	VS_RULES_LANDMASTER	= 0x2,
+	VS_RULES_ARWING		= 0x4,
+	VS_RULES_WOLFEN		= 0x8
 };
 
 
@@ -122,7 +122,7 @@ typedef struct g_VsModeDataStruct {
   u8 unk_00B;						// +0x00B (0x802A2E5F) (Padding?)
   f32 timeLimit;					// +0x00C (0x802A2E60)
   u8 unk_010; 						// +0x010 (0x802A2E64) (Player 2D Array)
-  u8 unk_011;						// +0x101 (0x802A2E65)
+  u8 unk_011;						// +0x011 (0x802A2E65)
   u8 unk_012;						// +0x102 (0x802A2E66)
   u8 unk_013;						// +0x103 (0x802A2E67)
   u8 p1Team;						// +0x104 (0x802A2E68)
