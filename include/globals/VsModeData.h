@@ -43,62 +43,62 @@ typedef enum SpawnFlags {
 
 
 typedef struct playerStatistics {
-    s16 Points;                          // +0x00
-    s16 Unk_1;                           // +0x02
-    s16 Unk_2;                           // +0x04
-    s16 BlasterKills;                    // +0x06
-    s16 ChargeBlasterGreenKills;         // +0x08
-    s16 ChargeBlasterBlueKills;          // +0x0A
-    s16 ChargeBlasterRedKills;           // +0x0C
-    s16 HomingLauncherKills;             // +0x0E
-    s16 SniperRifleKills;                // +0x10
-    s16 DemonSniperKills;                // +0x12
-    s16 SensorBombKills;                 // +0x14
-    s16 MachineGunKills;                 // +0x16
-    s16 GatlingGunKills;                 // +0x18
-    s16 FireBurstPodKills;               // +0x1A
-    s16 MissileLauncherKills;            // +0x1C
-    s16 GrenadeKills;                    // +0x1E
-    s16 Unk_3;                           // +0x20
-    s16 PredatorRocketKills;             // +0x22
-    s16 DemonLauncherKills;              // +0x24
-    s16 ArwingLaserKills;                // +0x26
-    s16 ArwingTwinLaserKills;            // +0x28
-    s16 ArwingTwinLaserKills2;           // +0x2A
-    s16 ArwingHyperLaserKills;           // +0x2C
-    s16 ArwingHyperLaserKills2;          // +0x2E
-    s16 ArwingChargeShotKills;           // +0x30
-    s16 ArwingHyperChargeShotKills;      // +0x32
-    s16 ArwingSmartBombKills;            // +0x34
-    s16 ArwingClusterBombKills;          // +0x36
-    s16 WolfenLaserKills;                // +0x38
-    s16 WolfenTwinLaserKills;            // +0x3A
-    s16 WolfenTwinLaserKills2;           // +0x3C
-    s16 WolfenHyperLaserKills;           // +0x3E
-    s16 WolfenHyperLaserKills2;          // +0x40
-    s16 WolfenChargeShotKills;           // +0x42
-    s16 WolfenHyperChargeShotKills;      // +0x44
-    s16 WolfenSmartBombKills;            // +0x46
-    s16 WolfenClusterBombKills;          // +0x48
-    s16 LandmasterCannonKills;           // +0x4A
-    s16 LandmasterHyperShotKills;        // +0x4C
-    s16 LandmasterChargeShotKills;       // +0x4E
-    s16 LandmasterHyperChargeShotKills;  // +0x50
-    s16 LandmasterCollisionKills;        // +0x52
-    s16 P1Kills;                         // +0x54
-    s16 P2Kills;                         // +0x56
-    s16 P3Kills;                         // +0x58
-    s16 P4Kills;                         // +0x5A
-    s16 BarriersUsed;                    // +0x5C
-    s16 StealthSuitsUsed;                // +0x5E
-    s16 FirstAidKitsUsed;                // +0x60
-    s16 LargeFirstAidKitsUsed;           // +0x62
-    s16 SilverRingsUsed;                 // +0x64
-    s16 GoldRingsUsed;                   // +0x66
-    s16 PlatinumRingsUsed;               // +0x68
-    s16 PowerUpgradesUsed;               // +0x6A
-    s16 Unk_4;                           // +0x6C
-    s16 SelfDestructs;                   // +0x6E
+    u16 Points;                          // +0x00
+    u16 Unk_1;                           // +0x02
+    u16 Unk_2;                           // +0x04
+    u16 BlasterKills;                    // +0x06
+    u16 ChargeBlasterGreenKills;         // +0x08
+    u16 ChargeBlasterBlueKills;          // +0x0A
+    u16 ChargeBlasterRedKills;           // +0x0C
+    u16 HomingLauncherKills;             // +0x0E
+    u16 SniperRifleKills;                // +0x10
+    u16 DemonSniperKills;                // +0x12
+    u16 SensorBombKills;                 // +0x14
+    u16 MachineGunKills;                 // +0x16
+    u16 GatlingGunKills;                 // +0x18
+    u16 FireBurstPodKills;               // +0x1A
+    u16 MissileLauncherKills;            // +0x1C
+    u16 GrenadeKills;                    // +0x1E
+    u16 Unk_3;                           // +0x20
+    u16 PredatorRocketKills;             // +0x22
+    u16 DemonLauncherKills;              // +0x24
+    u16 ArwingLaserKills;                // +0x26
+    u16 ArwingTwinLaserKills;            // +0x28
+    u16 ArwingTwinLaserKills2;           // +0x2A
+    u16 ArwingHyperLaserKills;           // +0x2C
+    u16 ArwingHyperLaserKills2;          // +0x2E
+    u16 ArwingChargeShotKills;           // +0x30
+    u16 ArwingHyperChargeShotKills;      // +0x32
+    u16 ArwingSmartBombKills;            // +0x34
+    u16 ArwingClusterBombKills;          // +0x36
+    u16 WolfenLaserKills;                // +0x38
+    u16 WolfenTwinLaserKills;            // +0x3A
+    u16 WolfenTwinLaserKills2;           // +0x3C
+    u16 WolfenHyperLaserKills;           // +0x3E
+    u16 WolfenHyperLaserKills2;          // +0x40
+    u16 WolfenChargeShotKills;           // +0x42
+    u16 WolfenHyperChargeShotKills;      // +0x44
+    u16 WolfenSmartBombKills;            // +0x46
+    u16 WolfenClusterBombKills;          // +0x48
+    u16 LandmasterCannonKills;           // +0x4A
+    u16 LandmasterHyperShotKills;        // +0x4C
+    u16 LandmasterChargeShotKills;       // +0x4E
+    u16 LandmasterHyperChargeShotKills;  // +0x50
+    u16 LandmasterCollisionKills;        // +0x52
+    u16 P1Kills;                         // +0x54
+    u16 P2Kills;                         // +0x56
+    u16 P3Kills;                         // +0x58
+    u16 P4Kills;                         // +0x5A
+    u16 BarriersUsed;                    // +0x5C
+    u16 StealthSuitsUsed;                // +0x5E
+    u16 FirstAidKitsUsed;                // +0x60
+    u16 LargeFirstAidKitsUsed;           // +0x62
+    u16 SilverRingsUsed;                 // +0x64
+    u16 GoldRingsUsed;                   // +0x66
+    u16 PlatinumRingsUsed;               // +0x68
+    u16 PowerUpgradesUsed;               // +0x6A
+    u16 Unk_4;                           // +0x6C
+    u16 SelfDestructs;                   // +0x6E
     f32 CrownTimer;                      // +0x70
 } playerStatistics;                      // Size = 0x74
 
@@ -134,6 +134,7 @@ typedef struct g_VsModeDataStruct {
   f32 p3Timer;						// +0x10C (0x802A2E74)
   f32 p4Timer;						// +0x110 (0x802A2E78)
   playerStatistics playerStats[4];	// p1-p4 stats blocks
+  u32 Unk_1F8;						// +0x1F8 (0x802A304C) (Padding?)
 } g_VsModeDataStruct;
 
 extern g_VsModeDataStruct g_VsModeData;
