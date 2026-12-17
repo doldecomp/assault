@@ -1,3 +1,4 @@
+// clang-format off
 #ifndef _DOLPHIN_H_
 #define _DOLPHIN_H_
 
