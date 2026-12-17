@@ -1,0 +1,13 @@
+# Formatting for game code
+BasedOnStyle: LLVM
+Standard: c++03 # MWCC predates C++11, so nested templates need `> >`
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 0 # Keep manual line breaks so long comments wrap
+AccessModifierOffset: -4
+PointerAlignment: Left
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AlignTrailingComments: true
+ReflowComments: false
+SortIncludes: false # Include order can matter for matching

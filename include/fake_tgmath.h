@@ -1,3 +1,4 @@
+// clang-format off
 #pragma cplusplus on
 
 extern inline float sqrtf(float x) {
