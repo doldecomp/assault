@@ -1,8 +1,7 @@
-extern "C" int printf(const char *, ...);
+extern "C" int printf(const char*, ...);
 #include <dolphin/types.h>
 
 extern "C" {
-
 
 extern f32 lbl_80385B00;
 extern u32 lbl_80385B1C;
@@ -11,17 +10,16 @@ extern u32 lbl_80385B24;
 extern u32 lbl_80385B28;
 extern f32 lbl_80385AA8[];
 
-f32 fn_8015ECE4(const void *v);
+f32 fn_8015ECE4(const void* v);
 f64 __frsqrte(f64);
 f32 fn_8015EFD0(s32 angle);
 f32 fn_8015F068(s32 angle);
 s32 fn_8015F1BC(f32 y, f32 x);
 u32 fn_8015F430(void);
 f64 fn_801FFD40(f64 x, f64 y);
-void fn_80160030(void *ptr);
+void fn_80160030(void* ptr);
 u32 fn_8015FFD4(u32 size);
 u32 fn_801752A4(void);
-
 
 u32 lbl_80385D28;
 u32 lbl_80385D2C;
@@ -39,14 +37,11 @@ static const f64 sThreeDouble = 3.0;
 static const f32 sZero = 0.0f;
 static const f32 sNegativeOne = -1.0f;
 
-
-
 // TODO: add to some sort of math header/library
 struct Vec2 {
     f32 x;
     f32 y;
 };
-
 
 // TODO: add to some sort of math header/library
 struct Vec3 {
@@ -55,14 +50,12 @@ struct Vec3 {
     f32 z;
 };
 
-
 // TODO: add to some sort of math header/library
 struct I32Vec3 {
     s32 x;
     s32 y;
     s32 z;
 };
-
 
 // TODO: add to some sort of math header/library
 struct MixedVec3 {
@@ -71,14 +64,12 @@ struct MixedVec3 {
     f32 z;
 };
 
-
 // TODO: add to some sort of math header/library
 struct AngleSrc {
     s32 angleX;
     s32 angleY;
     f32 scale;
 };
-
 
 // TODO: add to some sort of math header/library
 struct S16Angles {
@@ -94,14 +85,12 @@ struct S16Angles {
     s16 j;
 };
 
-
 // TODO: add to some sort of math header/library
 struct VecAngles {
     s32 x;
     s32 y;
     f32 z;
 };
-
 
 struct VecAnglesOut {
     s16 x;
@@ -114,7 +103,7 @@ struct VecAnglesOut {
 
 // TODO: determine where these belong
 typedef struct GameObj GameObj;
-typedef void (*ObjectCallback)(GameObj *);
+typedef void (*ObjectCallback)(GameObj*);
 struct GameObj {
     u32 id;
     u8 unk_04;
@@ -125,10 +114,10 @@ struct GameObj {
     u8 poolIndex;
     u8 depth;
     u8 unk_0E[2];
-    GameObj *parent;
-    GameObj *prev;
-    GameObj *next;
-    const char *name;
+    GameObj* parent;
+    GameObj* prev;
+    GameObj* next;
+    const char* name;
     ObjectCallback update;
     ObjectCallback draw;
     ObjectCallback free;
@@ -137,17 +126,17 @@ struct GameObj {
     u32 unk_34;
 };
 struct ObjectPool {
-    void *base;
-    GameObj *firstFree;
-    GameObj *lastFree;
+    void* base;
+    GameObj* firstFree;
+    GameObj* lastFree;
     u32 blockSize;
     u32 maxCount;
     u32 used;
     u32 highWater;
 };
 struct ObjectArena {
-    GameObj *head;
-    GameObj *tail;
+    GameObj* head;
+    GameObj* tail;
     u32 serial;
     ObjectPool pools[4];
 };
@@ -160,74 +149,73 @@ static inline f32 Ease(f32 t, s32 mode) {
     case 0:
         return t;
     case 1:
-        return sHalf * fn_8015F068((s32) (sFullRange * t - sHalfRange)) + sHalf;
+        return sHalf * fn_8015F068((s32)(sFullRange * t - sHalfRange)) + sHalf;
     case 2:
-        return fn_8015F068((s32) (sHalfRange * t));
+        return fn_8015F068((s32)(sHalfRange * t));
     case 3:
         if (t > sHalf) {
-            s = sOne - fn_8015F068((s32) (sFullRange * t - sHalfRange));
+            s = sOne - fn_8015F068((s32)(sFullRange * t - sHalfRange));
             x = sOne - s * s;
         } else {
-            s = sOne + fn_8015F068((s32) (sFullRange * t - sHalfRange));
+            s = sOne + fn_8015F068((s32)(sFullRange * t - sHalfRange));
             x = s * s - sOne;
         }
         return sHalf * x + sHalf;
     case 4:
-        s = sOne - fn_8015F068((s32) (sHalfRange * t));
+        s = sOne - fn_8015F068((s32)(sHalfRange * t));
         return sOne - s * s;
     case 5:
         if (t > sHalf) {
-            s = sOne - fn_8015F068((s32) (sFullRange * t - sHalfRange));
+            s = sOne - fn_8015F068((s32)(sFullRange * t - sHalfRange));
             x = sOne - s * s * s;
         } else {
-            s = sOne + fn_8015F068((s32) (sFullRange * t - sHalfRange));
+            s = sOne + fn_8015F068((s32)(sFullRange * t - sHalfRange));
             x = s * s * s - sOne;
         }
         return sHalf * x + sHalf;
     case 6:
-        s = sOne - fn_8015F068((s32) (sHalfRange * t));
+        s = sOne - fn_8015F068((s32)(sHalfRange * t));
         return sOne - s * s * s;
     default:
         return sOne;
     }
 }
 
-
-void fn_8003B3A0(Vec2 *out, Vec2 *from, Vec2 *to, f32 t, s32 mode) {
+void fn_8003B3A0(Vec2* out, Vec2* from, Vec2* to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
     out->x = from->x + (to->x - from->x) * e;
     out->y = from->y + (to->y - from->y) * e;
 }
 
-void fn_8003B5A8(I32Vec3 *out, I32Vec3 *from, I32Vec3 *to, f32 t, s32 mode) {
+void fn_8003B5A8(I32Vec3* out, I32Vec3* from, I32Vec3* to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
-    out->x = (s32) ((f32) from->x + (f32) ((((to->x - from->x) + 0x8000) & 0xFFFF) - 0x8000) * e);
-    out->y = (s32) ((f32) from->y + (f32) ((((to->y - from->y) + 0x8000) & 0xFFFF) - 0x8000) * e);
-    out->z = (s32) ((f32) from->z + (f32) ((((to->z - from->z) + 0x8000) & 0xFFFF) - 0x8000) * e);
+    out->x = (s32)((f32)from->x + (f32)((((to->x - from->x) + 0x8000) & 0xFFFF) - 0x8000) * e);
+    out->y = (s32)((f32)from->y + (f32)((((to->y - from->y) + 0x8000) & 0xFFFF) - 0x8000) * e);
+    out->z = (s32)((f32)from->z + (f32)((((to->z - from->z) + 0x8000) & 0xFFFF) - 0x8000) * e);
 }
 
-void fn_8003B898(Vec3 *out, Vec3 *from, Vec3 *to, f32 t, s32 mode) {
+void fn_8003B898(Vec3* out, Vec3* from, Vec3* to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
     out->x = from->x + (to->x - from->x) * e;
     out->y = from->y + (to->y - from->y) * e;
     out->z = from->z + (to->z - from->z) * e;
 }
 
-void fn_8003BAB4(MixedVec3 *out, MixedVec3 *from, MixedVec3 *to, f32 t, s32 mode) {
+void fn_8003BAB4(MixedVec3* out, MixedVec3* from, MixedVec3* to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
-    out->x = (s32) ((f32) from->x + (f32) (to->x - from->x) * e);
-    out->y = (s32) ((f32) from->y + (f32) (to->y - from->y) * e);
+    out->x = (s32)((f32)from->x + (f32)(to->x - from->x) * e);
+    out->y = (s32)((f32)from->y + (f32)(to->y - from->y) * e);
     out->z = from->z + (to->z - from->z) * e;
 }
 
 s32 fn_8003BD40(s32 from, s32 to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
-    return (s32) ((f32) from + (f32) ((((to - from) + 0x8000) & 0xFFFF) - 0x8000) * e);
+    return (s32)((f32)from + (f32)((((to - from) + 0x8000) & 0xFFFF) - 0x8000) * e);
 }
 
 s32 fn_8003BF68(s32 from, s32 to, f32 t, s32 mode) {
     f32 e = Ease(t, mode);
-    return (s32) ((f32) from + (f32) (to - from) * e);
+    return (s32)((f32)from + (f32)(to - from) * e);
 }
 
 f32 fn_8003C180(f32 from, f32 to, f32 t, s32 mode) {
@@ -262,16 +250,16 @@ f32 fn_8003C370(f32 start, f32 end, f32 p0, f32 p1, f32 value) {
         return dist * sign;
     }
     if (p0 != p1) {
-        a = (f32) fn_801FFD40(sOne - p1, lbl_80385B00);
+        a = (f32)fn_801FFD40(sOne - p1, lbl_80385B00);
         ratio = dist / range;
         if (ratio >= sOne) {
             x = dist * a;
         } else {
-            b = (f32) fn_801FFD40(sOne - p0, lbl_80385B00);
+            b = (f32)fn_801FFD40(sOne - p0, lbl_80385B00);
             x = dist * ((a - b) * ratio + b);
         }
     } else {
-        a = (f32) fn_801FFD40(sOne - p1, lbl_80385B00);
+        a = (f32)fn_801FFD40(sOne - p1, lbl_80385B00);
         x = dist * a;
     }
     if (x > range) {
@@ -304,11 +292,11 @@ static inline s32 MyFpClassify(f32 x) {
 
 static inline f32 MySqrt(f32 x) {
     if (x > sZero) {
-        f64 guess = __frsqrte((f64) x);
+        f64 guess = __frsqrte((f64)x);
         guess = sHalfDouble * guess * (sThreeDouble - guess * guess * x);
         guess = sHalfDouble * guess * (sThreeDouble - guess * guess * x);
         guess = sHalfDouble * guess * (sThreeDouble - guess * guess * x);
-        return (f32) (x * guess);
+        return (f32)(x * guess);
     }
     if (x < sZero) {
         return lbl_80385AA8[0];
@@ -319,21 +307,21 @@ static inline f32 MySqrt(f32 x) {
     return x;
 }
 
-void fn_8003C4D4(S16Angles *out, Vec3 *v) {
+void fn_8003C4D4(S16Angles* out, Vec3* v) {
     f32 len = MySqrt(v->x * v->x + v->z * v->z);
-    out->a = (s16) fn_8015F1BC(-v->y, len);
-    out->b = (s16) fn_8015F1BC(v->x, v->z);
+    out->a = (s16)fn_8015F1BC(-v->y, len);
+    out->b = (s16)fn_8015F1BC(v->x, v->z);
     out->c = 0;
 }
 
-void fn_8003C614(VecAngles *out, Vec3 *v) {
+void fn_8003C614(VecAngles* out, Vec3* v) {
     out->x = fn_8015F1BC(v->x, v->z);
     f32 len = MySqrt(v->x * v->x + v->z * v->z);
     out->y = fn_8015F1BC(v->y, len);
     out->z = fn_8015ECE4(v);
 }
 
-void fn_8003C754(Vec3 *out, AngleSrc *src) {
+void fn_8003C754(Vec3* out, AngleSrc* src) {
     f32 c = fn_8015EFD0(src->angleY);
     out->y = src->scale * fn_8015F068(src->angleY);
     out->x = c * (src->scale * fn_8015F068(src->angleX));
@@ -343,7 +331,7 @@ void fn_8003C754(Vec3 *out, AngleSrc *src) {
 f32 fn_8003C7E8(f32 x) {
     f32 v = x;
     v += sHalf;
-    f32 f = (f32) (s32) v;
+    f32 f = (f32)(s32)v;
     v = v - f;
     if (v < sZero) {
         v = sOne + v;
@@ -352,7 +340,7 @@ f32 fn_8003C7E8(f32 x) {
 }
 
 f32 fn_8003C844(f32 x) {
-    f32 f = (f32) (s32) x;
+    f32 f = (f32)(s32)x;
     x = x - f;
     if (x < sZero) {
         x = sOne + x;
@@ -361,11 +349,11 @@ f32 fn_8003C844(f32 x) {
 }
 
 f32 fn_8003C890(f32 x) {
-    return (f32) (s32) x;
+    return (f32)(s32)x;
 }
 
 f32 fn_8003C8C4(f32 x) {
-    return x - (f32) (s32) x;
+    return x - (f32)(s32)x;
 }
 
 s32 fn_8003C8FC(void) {
@@ -376,15 +364,15 @@ s32 fn_8003C8FC(void) {
 }
 
 f32 fn_8003C92C(f32 a, f32 b) {
-    f32 ratio = (f32) (s32) (fn_8015F430() & 0x7fff) / sFullRange;
+    f32 ratio = (f32)(s32)(fn_8015F430() & 0x7fff) / sFullRange;
     return a + ratio * (b - a);
 }
 
 s32 fn_8003C9A4(s32 min, s32 max) {
-    return min + ((max + 1 - min) * (s32) (fn_8015F430() & 0x7fff)) / 0x8000;
+    return min + ((max + 1 - min) * (s32)(fn_8015F430() & 0x7fff)) / 0x8000;
 }
 
-GameObj *fn_8003C9F8(GameObj *obj) {
+GameObj* fn_8003C9F8(GameObj* obj) {
     if (obj == 0) {
         return obj;
     }
@@ -394,7 +382,7 @@ GameObj *fn_8003C9F8(GameObj *obj) {
         if (obj == 0) {
             return obj;
         }
-    } while ((s32) depth < (s32) obj->depth);
+    } while ((s32)depth < (s32)obj->depth);
     return obj;
 }
 
@@ -408,7 +396,7 @@ const char lbl_803874D8[6] = "Error";
 const char lbl_803874E0[8] = "Warning";
 const char lbl_803874E8[5] = "NULL";
 
-void fn_8003CA20(GameObj *obj) {
+void fn_8003CA20(GameObj* obj) {
     if (obj == 0) {
         return;
     }
@@ -417,7 +405,7 @@ void fn_8003CA20(GameObj *obj) {
         if (obj->timing != 0 && (obj->flags & 1) != 0) {
             obj->timing(obj);
             u32 ts = fn_801752A4();
-            if ((s32) ts > (s32) lbl_80385D28) {
+            if ((s32)ts > (s32)lbl_80385D28) {
                 lbl_80385B28 = lbl_80385D28;
                 lbl_80385D28 = ts;
                 if (lbl_80385B1C != 0) {
@@ -435,21 +423,21 @@ void fn_8003CA20(GameObj *obj) {
             if (ts < lbl_80385B24) {
                 lbl_80385B1C = 1;
                 lbl_80385D2C = 1;
-                const char *label = ((s32) ts < 0) ? lbl_803874D8 : lbl_803874E0;
+                const char* label = ((s32)ts < 0) ? lbl_803874D8 : lbl_803874E0;
                 printf(lbl_8020A448, label, ts, ts, obj->name);
             }
             lbl_80385D28 = ts;
         }
         obj = obj->next;
-    } while (obj != 0 && (s32) depth < (s32) obj->depth);
+    } while (obj != 0 && (s32)depth < (s32)obj->depth);
 }
 
-static inline GameObj *TraverseChildren(GameObj *obj) {
-    GameObj *last = obj;
+static inline GameObj* TraverseChildren(GameObj* obj) {
+    GameObj* last = obj;
     if (obj != 0 && obj->childCount != 0) {
         s32 childDepth = obj->depth;
         obj = obj->next;
-        while (obj != 0 && childDepth < (s32) obj->depth) {
+        while (obj != 0 && childDepth < (s32)obj->depth) {
             if (obj->draw != 0) {
                 obj->draw(obj);
             }
@@ -460,8 +448,7 @@ static inline GameObj *TraverseChildren(GameObj *obj) {
     return last;
 }
 
-
-void fn_8003CB48(GameObj *obj, u32 paused) {
+void fn_8003CB48(GameObj* obj, u32 paused) {
     if (obj == 0) {
         return;
     }
@@ -477,10 +464,10 @@ void fn_8003CB48(GameObj *obj, u32 paused) {
             obj = TraverseChildren(obj);
         }
         obj = obj->next;
-    } while (obj != 0 && (s32) depth < (s32) obj->depth);
+    } while (obj != 0 && (s32)depth < (s32)obj->depth);
 }
 
-void fn_8003CC58(GameObj *obj, u32 paused) { // NOTE: this is where each game object's update callback gets called
+void fn_8003CC58(GameObj* obj, u32 paused) { // NOTE: this is where each game object's update callback gets called
     if (obj == 0) {
         return;
     }
@@ -495,7 +482,7 @@ void fn_8003CC58(GameObj *obj, u32 paused) { // NOTE: this is where each game ob
         if (obj->timing != 0 && (obj->flags & 1) != 0) {
             obj->timing(obj);
             u32 ts = fn_801752A4();
-            if ((s32) ts > (s32) lbl_80385D28) {
+            if ((s32)ts > (s32)lbl_80385D28) {
                 lbl_80385B28 = lbl_80385D28;
                 lbl_80385D28 = ts;
                 if (lbl_80385B1C != 0) {
@@ -513,7 +500,7 @@ void fn_8003CC58(GameObj *obj, u32 paused) { // NOTE: this is where each game ob
             if (ts < lbl_80385B24) {
                 lbl_80385B1C = 1;
                 lbl_80385D2C = 1;
-                const char *label = ((s32) ts < 0) ? lbl_803874D8 : lbl_803874E0;
+                const char* label = ((s32)ts < 0) ? lbl_803874D8 : lbl_803874E0;
                 printf(lbl_8020A448, label, ts, ts, obj->name);
             }
             lbl_80385D28 = ts;
@@ -522,10 +509,10 @@ void fn_8003CC58(GameObj *obj, u32 paused) { // NOTE: this is where each game ob
             obj = TraverseChildren(obj);
         }
         obj = obj->next;
-    } while (obj != 0 && (s32) depth < (s32) obj->depth);
+    } while (obj != 0 && (s32)depth < (s32)obj->depth);
 }
 
-void fn_8003CE38(GameObj *obj, u32 enableHigh, u32 enableChildren) {
+void fn_8003CE38(GameObj* obj, u32 enableHigh, u32 enableChildren) {
     if (enableHigh != 0) {
         obj->flags |= 0x8000;
     } else {
@@ -540,8 +527,8 @@ void fn_8003CE38(GameObj *obj, u32 enableHigh, u32 enableChildren) {
 
 /* Shared inline helper: return node's pool, invoke its free callback and push
  * it onto that pool's free list. */
-static inline ObjectPool *Object_PushFreeList(ObjectArena *arena, GameObj *node) {
-    ObjectPool *pool = &arena->pools[node->poolIndex];
+static inline ObjectPool* Object_PushFreeList(ObjectArena* arena, GameObj* node) {
+    ObjectPool* pool = &arena->pools[node->poolIndex];
     if (node->free != 0) {
         node->free(node);
     }
@@ -550,17 +537,17 @@ static inline ObjectPool *Object_PushFreeList(ObjectArena *arena, GameObj *node)
     return pool;
 }
 
-s32 fn_8003CE84(ObjectArena *arena, GameObj *obj) {
+s32 fn_8003CE84(ObjectArena* arena, GameObj* obj) {
     if (obj == 0) {
         return 0;
     }
-    if (obj->id == (u32) -1) {
+    if (obj->id == (u32)-1) {
         return 0;
     }
-    GameObj *node = obj->next;
+    GameObj* node = obj->next;
     while (node != 0 && obj->depth < node->depth) {
-        if (node->id != (u32) -1) {
-            ObjectPool *pool = Object_PushFreeList(arena, node);
+        if (node->id != (u32)-1) {
+            ObjectPool* pool = Object_PushFreeList(arena, node);
             if (node->prev != 0) {
                 node->prev->next = node->next;
                 if (node->parent != 0) {
@@ -575,7 +562,7 @@ s32 fn_8003CE84(ObjectArena *arena, GameObj *obj) {
                 arena->tail = node->prev;
             }
             pool->used--;
-            node->id = (u32) -1;
+            node->id = (u32)-1;
             node->draw = 0;
             node->timing = 0;
         }
@@ -584,15 +571,15 @@ s32 fn_8003CE84(ObjectArena *arena, GameObj *obj) {
     return 1;
 }
 
-s32 fn_8003CFD0(ObjectArena *arena, GameObj *obj) {
+s32 fn_8003CFD0(ObjectArena* arena, GameObj* obj) {
     if (obj == 0) {
         return 0;
     }
-    if (obj->id == (u32) -1) {
+    if (obj->id == (u32)-1) {
         return 0;
     }
     if (obj->childCount == 0) {
-        ObjectPool *pool = Object_PushFreeList(arena, obj);
+        ObjectPool* pool = Object_PushFreeList(arena, obj);
         if (obj->prev != 0) {
             obj->prev->next = obj->next;
             if (obj->parent != 0) {
@@ -607,11 +594,11 @@ s32 fn_8003CFD0(ObjectArena *arena, GameObj *obj) {
             arena->tail = obj->prev;
         }
         pool->used--;
-        obj->id = (u32) -1;
+        obj->id = (u32)-1;
         obj->draw = 0;
         obj->timing = 0;
     } else {
-        ObjectPool *pool = Object_PushFreeList(arena, obj);
+        ObjectPool* pool = Object_PushFreeList(arena, obj);
         if (obj->prev != 0) {
             obj->prev->next = obj->next;
             if (obj->parent != 0) {
@@ -622,8 +609,8 @@ s32 fn_8003CFD0(ObjectArena *arena, GameObj *obj) {
         }
         obj->next->prev = obj->prev;
         s32 remaining;
-        GameObj *parent;
-        GameObj *child;
+        GameObj* parent;
+        GameObj* child;
         child = obj;
         parent = obj->parent;
         remaining = obj->childCount;
@@ -635,18 +622,18 @@ s32 fn_8003CFD0(ObjectArena *arena, GameObj *obj) {
                     parent->childCount++;
                 }
             }
-            remaining = remaining + (s32) child->childCount - 1;
+            remaining = remaining + (s32)child->childCount - 1;
         }
         pool->used--;
-        obj->id = (u32) -1;
+        obj->id = (u32)-1;
         obj->draw = 0;
         obj->timing = 0;
     }
     return 1;
 }
-static inline ObjectPool *FindObjectPool(ObjectArena *arena, s16 size) {
+static inline ObjectPool* FindObjectPool(ObjectArena* arena, s16 size) {
     for (s32 i = 0; i < 4; i++) {
-        ObjectPool *p = &arena->pools[i];
+        ObjectPool* p = &arena->pools[i];
         if (p->blockSize >= size && p->maxCount > p->used) {
             return p;
         }
@@ -654,36 +641,36 @@ static inline ObjectPool *FindObjectPool(ObjectArena *arena, s16 size) {
     return 0;
 }
 
-static inline void ZeroMemory(u32 *p, s32 words) {
+static inline void ZeroMemory(u32* p, s32 words) {
     while (words-- > 0) {
         *p++ = 0;
     }
 }
 
-GameObj *fn_8003D1D4(ObjectArena *arena, GameObj *parent, s32 childIndex, s16 size) {
-    if (parent != 0 && parent->id == (u32) -1) {
+GameObj* fn_8003D1D4(ObjectArena* arena, GameObj* parent, s32 childIndex, s16 size) {
+    if (parent != 0 && parent->id == (u32)-1) {
         return 0;
     }
-    ObjectPool *pool = FindObjectPool(arena, size);
+    ObjectPool* pool = FindObjectPool(arena, size);
     if (pool == 0) {
         return 0;
     }
-    GameObj *node = pool->firstFree;
+    GameObj* node = pool->firstFree;
     pool->firstFree = node->next;
-    GameObj *prev;
+    GameObj* prev;
     if (parent != 0) {
         if (childIndex < 0) {
-            childIndex = (s32) parent->childCount + childIndex + 1;
+            childIndex = (s32)parent->childCount + childIndex + 1;
             if (childIndex < 0) {
                 childIndex = 0;
             }
-        } else if (childIndex > (s32) parent->childCount) {
+        } else if (childIndex > (s32)parent->childCount) {
             childIndex = parent->childCount;
         }
         prev = parent;
         while (childIndex != 0) {
             prev = prev->next;
-            childIndex = childIndex + (s32) prev->childCount - 1;
+            childIndex = childIndex + (s32)prev->childCount - 1;
         }
         node->next = prev->next;
         prev->next = node;
@@ -694,7 +681,7 @@ GameObj *fn_8003D1D4(ObjectArena *arena, GameObj *parent, s32 childIndex, s16 si
         }
         parent->childCount++;
     } else {
-        GameObj *p;
+        GameObj* p;
         node->next = p = 0;
         if (arena->head == 0) {
             arena->head = node;
@@ -726,27 +713,27 @@ GameObj *fn_8003D1D4(ObjectArena *arena, GameObj *parent, s32 childIndex, s16 si
     node->unk_30 = 0;
     node->unk_34 = 0;
     arena->serial++;
-    if (arena->serial == (u32) -1) {
+    if (arena->serial == (u32)-1) {
         arena->serial = 0;
     }
     pool->used++;
     if (pool->highWater < pool->used) {
         pool->highWater = pool->used;
     }
-    ZeroMemory((u32 *) ((u8 *) node + 0x38), (s32) (pool->blockSize - 0x38) / 4);
+    ZeroMemory((u32*)((u8*)node + 0x38), (s32)(pool->blockSize - 0x38) / 4);
     return node;
 }
 
-static inline void InitPool(ObjectArena *arena, s32 index, void *mem, u32 blockSize, u32 count) {
+static inline void InitPool(ObjectArena* arena, s32 index, void* mem, u32 blockSize, u32 count) {
     arena->pools[index].base = mem;
-    GameObj *block = (GameObj *) mem;
+    GameObj* block = (GameObj*)mem;
     arena->pools[index].firstFree = block;
     for (u32 j = 0; j < count; j++) {
-        block = (GameObj *) ((u8 *) mem + j * blockSize);
-        block->id = (u32) -1;
-        block->blockSize = (u16) blockSize;
-        block->poolIndex = (u8) index;
-        block->next = (GameObj *) ((u8 *) mem + (j + 1) * blockSize);
+        block = (GameObj*)((u8*)mem + j * blockSize);
+        block->id = (u32)-1;
+        block->blockSize = (u16)blockSize;
+        block->poolIndex = (u8)index;
+        block->next = (GameObj*)((u8*)mem + (j + 1) * blockSize);
     }
     block->next = 0;
     arena->pools[index].lastFree = block;
@@ -756,14 +743,14 @@ static inline void InitPool(ObjectArena *arena, s32 index, void *mem, u32 blockS
     arena->pools[index].highWater = 0;
 }
 
-static inline void *InitOnePool(ObjectArena *arena, s32 index, const u32 *table) {
+static inline void* InitOnePool(ObjectArena* arena, s32 index, const u32* table) {
     u32 count = table[1];
     u32 blockSize = table[0];
-    void *mem;
+    void* mem;
     if (blockSize < 0x38 || count <= 1) {
         mem = 0;
     } else {
-        mem = (void *) fn_8015FFD4((blockSize * count + 0x1f) & ~0x1f);
+        mem = (void*)fn_8015FFD4((blockSize * count + 0x1f) & ~0x1f);
         if (mem == 0) {
             mem = 0;
         } else {
@@ -773,14 +760,14 @@ static inline void *InitOnePool(ObjectArena *arena, s32 index, const u32 *table)
     return mem;
 }
 
-s32 fn_8003D47C(ObjectArena *arena, const u32 *table) {
-    void *allocations[4];
+s32 fn_8003D47C(ObjectArena* arena, const u32* table) {
+    void* allocations[4];
     s32 countPools = 0;
     arena->head = 0;
     arena->tail = 0;
     arena->serial = 0;
     while (countPools < 4) {
-        void *mem = InitOnePool(arena, countPools, table);
+        void* mem = InitOnePool(arena, countPools, table);
         allocations[countPools] = mem;
         if (allocations[countPools] == 0) {
             for (s32 j = 0; j < countPools; j++) {
@@ -793,5 +780,4 @@ s32 fn_8003D47C(ObjectArena *arena, const u32 *table) {
     }
     return 1;
 }
-
 }
