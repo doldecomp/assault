@@ -37,6 +37,10 @@ typedef int BOOL;
 #define NULL ((void*)0)
 #endif
 
+#ifndef NULLPTR
+#define NULLPTR 0
+#endif
+
 #include "libc/stdio.h"
 #include "libc/stdarg.h"
 #include "libc/string.h"
