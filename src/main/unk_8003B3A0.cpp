@@ -36,7 +36,7 @@ ObjGeneral* Obj_Constructor_InitialSetup(ObjectManager* objectManager, ObjGenera
         return 0;
     }
 
-    // Update the object's pointers and the global heap data
+    // Update the object's pointers and the global heap pointers
     ObjGeneral* toReturn = validPool->firstFree;
     validPool->firstFree = toReturn->nextObj;
     ObjGeneral* prev;
