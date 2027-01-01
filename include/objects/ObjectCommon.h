@@ -1,5 +1,5 @@
-#ifndef OBJECTS_OBJECT_COMMON_H
-#define OBJECTS_OBJECT_COMMON_H
+#ifndef OBJECTS_OBJECTCOMMON_H
+#define OBJECTS_OBJECTCOMMON_H
 
 #include <dolphin/types.h>
 

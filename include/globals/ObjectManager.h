@@ -2,7 +2,7 @@
 #define OBJECTS_OBJECTMANAGER_H
 
 #include <dolphin/types.h>
-#include <objects/object_common.h>
+#include <objects/ObjectCommon.h>
 
 // the objects are placed in slots divided into 1 of 4 pools
 // This struct is for info of 1 of those pools
@@ -32,5 +32,17 @@ struct ObjectManager {
 };
 
 extern ObjectManager g_ObjectManager;
+
+// The heap is a bunch of slots of different sizes. Each slot size has its own pool.
+// This finds the first valid heap pool given an object's size
+static inline HeapPoolInfo* FindFreeHeapPool(ObjectManager* objectManager, s16 objSize) {
+    for (s32 i = 0; i < 4; i++) {
+        HeapPoolInfo* pool = &objectManager->heapPool[i];
+        if ((pool->heapSlotSize >= objSize) && (pool->totalSlots > pool->curSlotsUsed)) {
+            return pool;
+        }
+    }
+    return NULLPTR;
+}
 
 #endif
